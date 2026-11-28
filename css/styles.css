@@ -77,6 +77,12 @@ body {
     margin: 0 auto;
 }
 
+@media screen and (max-width: 768px) {
+    .QRCODE {
+        display: none;
+    }
+}
+
 .contact {
     text-align: center;
     color: #ffffff;
