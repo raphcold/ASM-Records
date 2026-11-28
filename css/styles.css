@@ -67,7 +67,7 @@ body {
 }
 
 .spacer2 {
-    height: 150px;
+    height: 140px;
 }
 
 .QRCODE {
@@ -75,4 +75,19 @@ body {
     width: 140px;
     max-width: 90%;
     margin: 0 auto;
+}
+
+.contact {
+    text-align: center;
+    color: #ffffff;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.contact p {
+
+    font-size: 18px;
+    color: #bdbdbd;
+    font-family: "Listen", sans-serif;
+    font-style: normal;
 }
