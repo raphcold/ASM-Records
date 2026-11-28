@@ -18,7 +18,7 @@ body {
 }
 
 .spacer {
-    height: 300px;
+    height: 240px;
 }
 
 .listen-button {
@@ -37,6 +37,24 @@ body {
     transition: background-color 0.3s ease, color 0.3s ease;
     font-family: "Listen", sans-serif;
     font-style: normal;
+}
+
+.support-button {
+    text-align: center;
+    width: 107px;
+    display: block;
+    margin: 30px auto;
+    padding: 10px 28px;
+    background: #222222;
+    color: #ffffff;
+    font-size: 14px;
+    border-radius: 50px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    font-family: "Listen", sans-serif;
+    font-style: normal;
+     border: 1px solid #fff;
 }
 
 .listen-button:hover {
