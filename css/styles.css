@@ -18,7 +18,7 @@ body {
 }
 
 .spacer {
-    height: 400px;
+    height: 300px;
 }
 
 .listen-button {
@@ -42,4 +42,15 @@ body {
 .listen-button:hover {
     background-color: #000000;
     color: #ffffff;
+}
+
+.spacer2 {
+    height: 150px;
+}
+
+.QRCODE {
+    display: block;
+    width: 140px;
+    max-width: 90%;
+    margin: 0 auto;
 }
