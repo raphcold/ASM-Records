@@ -1,0 +1,45 @@
+@font-face {
+    font-family: "Listen";
+    src: url("../fonts/listen.ttf") format("truetype");
+}
+
+
+body {
+    margin: 0 auto;
+    background-color: #000;
+    color: #fff;
+}
+
+.logo {
+    display: block;
+    width: 260px;
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+.spacer {
+    height: 400px;
+}
+
+.listen-button {
+    text-align: center;
+    width: 50px;
+    display: block;
+    margin: 30px auto;
+    padding: 10px 28px;
+    background: #222222;
+    color: #fff;
+    border: 1px solid #fff;
+    font-size: 14px;
+    border-radius: 50px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    font-family: "Listen", sans-serif;
+    font-style: normal;
+}
+
+.listen-button:hover {
+    background-color: #000000;
+    color: #ffffff;
+}
