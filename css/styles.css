@@ -82,54 +82,10 @@ body {
 .logo {
     display: block;
     width: 260px;
-    max-width: 90%;
+    max-width: 100%;
     height: 110px;
     margin: 0 auto;
-
-    opacity: 0;
-    filter: blur(5px);
-
-    animation:
-        logoOpacity 1.7s ease-in forwards,
-        logoBlur 1.7s linear forwards,
-        logoTransform 1.7s ease-out forwards;
 }
-
-/* Opacité */
-@keyframes logoOpacity {
-    from {
-        opacity: 0;
-    }
-
-    to {
-        opacity: 1;
-    }
-}
-
-/* Netteté */
-@keyframes logoBlur {
-    from {
-        filter: blur(5px);
-    }
-
-    to {
-        filter: blur(0);
-    }
-}
-
-/* Mouvement et zoom */
-@keyframes logoTransform {
-    from {
-        scale(1.5);
-    }
-
-    to {
-       scale(1);
-    }
-}
-
-
-
 
 
 
