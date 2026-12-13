@@ -64,6 +64,12 @@ body {
     height: 180px;
 }
 
+@media (max-width: 768px) {
+    .spacer2 {
+        display: none;
+    }
+}
+
 .contact {
     text-align: center;
     color: #ffffff;
