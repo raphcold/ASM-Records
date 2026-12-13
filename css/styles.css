@@ -1,6 +1,7 @@
 @font-face {
     font-family: "Listen";
-    src: url("../fonts/listen.ttf") format("truetype");
+    src: url("../fonts/listen.ttf") format("trueType");
+    font-display: block;
 }
 
 
@@ -8,13 +9,6 @@ body {
     margin: 0 auto;
     background-color: #000;
     color: #fff;
-}
-
-.logo {
-    display: block;
-    width: 260px;
-    max-width: 90%;
-    margin: 0 auto;
 }
 
 .spacer {
@@ -70,19 +64,6 @@ body {
     height: 140px;
 }
 
-.QRCODE {
-    display: block;
-    width: 140px;
-    max-width: 90%;
-    margin: 0 auto;
-}
-
-@media screen and (max-width: 768px) {
-    .QRCODE {
-        display: none;
-    }
-}
-
 .contact {
     text-align: center;
     color: #ffffff;
@@ -97,3 +78,60 @@ body {
     font-family: "Listen", sans-serif;
     font-style: normal;
 }
+
+.logo {
+    display: block;
+    width: 260px;
+    max-width: 90%;
+    height: 110px;
+    margin: 0 auto;
+
+    opacity: 0;
+    filter: blur(5px);
+
+    animation:
+        logoOpacity 1.7s ease-in forwards,
+        logoBlur 1.7s linear forwards,
+        logoTransform 1.7s ease-out forwards;
+}
+
+/* Opacité */
+@keyframes logoOpacity {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Netteté */
+@keyframes logoBlur {
+    from {
+        filter: blur(5px);
+    }
+
+    to {
+        filter: blur(0);
+    }
+}
+
+/* Mouvement et zoom */
+@keyframes logoTransform {
+    from {
+        scale(1.5);
+    }
+
+    to {
+       scale(1);
+    }
+}
+
+
+
+
+
+
+
+
