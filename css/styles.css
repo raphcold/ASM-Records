@@ -15,6 +15,14 @@ body {
     height: 200px;
 }
 
+
+
+.contact {
+    letter-spacing: 1px;
+}
+
+
+
 .listen-button {
     text-align: center;
     width: 50px;
@@ -32,6 +40,50 @@ body {
     font-family: "Listen", sans-serif;
     font-style: normal;
 }
+
+.listen-button,
+.support-button,
+.contact{
+    opacity: 0;
+
+    animation:
+        fadeIn 1.2s ease forwards;
+}
+
+
+/* Apparition */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 .support-button {
     text-align: center;
