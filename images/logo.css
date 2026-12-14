@@ -3,7 +3,7 @@
     filter: blur(var(--blur-start, 3px));
 
     animation:
-        logoOpacity 1.2s ease-in forwards,
+        logoOpacity var(--opacity-duration, 1.2s) var(--opacity-easing, ease-in) forwards,
         logoBlur 1.2s linear forwards,
         logoTransform 1.7s ease-out forwards;
 
@@ -12,9 +12,10 @@
 
 /* Paramètres individuels */
 .logo-contour {
-    --delay: 0s;
+    --delay: 1.1s;
     --opacity-start: 0;
-    --blur-start: 3px;
+    --blur-start: 0;
+
 }
 
 .logo-asm {
@@ -48,6 +49,3 @@
         filter: blur(0);
     }
 }
-
-
-
