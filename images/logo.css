@@ -12,20 +12,20 @@
 
 /* Paramètres individuels */
 .logo-contour {
-    --delay: 1.1s;
+    --delay: 0.7s;
     --opacity-start: 0;
     --blur-start: 0;
 
 }
 
 .logo-asm {
-    --delay: 0.4s;
+    --delay: 0.2s;
     --opacity-start: 0;
     --blur-start: 4px;
 }
 
 .logo-records {
-    --delay: 1.1s;
+    --delay: 1s;
     --opacity-start: 0;
     --blur-start: 2px;
 }
