@@ -97,11 +97,13 @@ body {
 }
 
 .streaming-platforms {
+    box-sizing: border-box;
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 24px;
-    max-width: 640px;
+    width: 100%;
+    max-width: 720px;
     margin: 28px auto 0;
     padding: 0 24px;
     opacity: 0;
@@ -130,7 +132,7 @@ body {
     outline-offset: 4px;
 }
 
-@media (max-width: 520px) {
+@media (max-width: 719px) {
     .streaming-platforms {
         --logo-size: min(150px, calc((100vw - 48px) / 2));
         display: grid;
