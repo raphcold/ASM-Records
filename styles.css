@@ -1,0 +1,275 @@
+@font-face {
+    font-family: "Listen";
+    src: url("../fonts/listen.ttf") format("trueType");
+    font-display: block;
+}
+
+
+body {
+    margin: 0 auto;
+    background-color: #000;
+    color: #fff;
+}
+
+.spacer {
+    height: 200px;
+}
+
+@media (min-width: 521px) {
+    .spacer2 {
+        height: 180px;
+    }
+}
+
+
+.contact {
+    letter-spacing: 1px;
+}
+
+
+
+.support-button,
+.contact{
+    opacity: 0;
+
+    animation:
+        fadeIn 1.2s ease forwards;
+}
+
+
+/* Apparition */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+
+.support-button {
+    text-align: center;
+    width: 107px;
+    display: block;
+    margin: 30px auto;
+    padding: 10px 28px;
+    background: #000000;
+    color: #fff;
+    border: 1px solid #fff;
+    font-size: 14px;
+    border-radius: 50px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    font-family: "Listen", sans-serif;
+    font-style: normal;
+    animation-delay: 2.4s;
+}
+
+.support-button:hover {
+    background-color: #000000;
+    color: #b3b3b3;
+}
+
+.contact {
+    text-align: center;
+    color: #ffffff;
+    max-width: 700px;
+    margin: 0 auto;
+    animation-delay: 3.6s;
+}
+
+.contact p {
+
+    font-size: 21px;
+    color: #ffffff;
+    font-family: "Listen", sans-serif;
+    font-style: normal;
+}
+
+.logo {
+    display: block;
+    width: 260px;
+    max-width: 100%;
+    height: 110px;
+    margin: 0 auto;
+}
+
+.streaming-platforms {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    width: 100%;
+    max-width: 720px;
+    margin: 28px auto 0;
+    padding: 0 24px;
+    opacity: 0;
+    animation: fadeIn 1.2s ease 1.2s forwards;
+}
+
+.streaming-platforms {
+    --logo-size: 150px; /* change uniquement cette valeur */
+}
+
+.streaming-platforms img {
+    width: var(--logo-size);
+    height: calc(var(--logo-size) * 0.54);
+    object-fit: contain;
+}
+
+.streaming-platforms a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+}
+
+.streaming-platforms a:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 4px;
+}
+
+@media (max-width: 719px) {
+    .streaming-platforms {
+        --logo-size: min(150px, calc((100vw - 48px) / 2));
+        display: grid;
+        grid-template-columns: repeat(2, var(--logo-size));
+        justify-content: center;
+        gap: 16px;
+        max-width: none;
+        padding: 0 16px;
+    }
+}
+
+.playlist-page {
+    box-sizing: border-box;
+    display: grid;
+    min-height: 100vh;
+    place-items: center;
+    padding: 48px 24px;
+    text-align: center;
+}
+
+.playlist-page__content {
+    max-width: 520px;
+}
+
+.playlist-page__logo {
+    width: 150px;
+    height: 82px;
+    object-fit: contain;
+}
+
+.playlist-page h1,
+.playlist-page p,
+.playlist-page__back {
+    font-family: "Listen", sans-serif;
+    font-style: normal;
+}
+
+.playlist-page h1 {
+    font-size: 28px;
+    font-weight: normal;
+    margin: 28px 0 16px;
+}
+
+.playlist-page p {
+    font-size: 17px;
+    line-height: 1.5;
+    margin: 0 0 32px;
+}
+
+.playlist-page__back {
+    color: #fff;
+    text-decoration: none;
+}
+
+.playlist-page__back:hover {
+    color: #b3b3b3;
+}
+
+.playlist-page--embeds {
+    display: block;
+    padding: 48px 0;
+}
+
+.playlist-embeds {
+    display: grid;
+    gap: 24px;
+    width: 40%;
+    min-width: 500px;
+    max-width: none;
+    margin: 0 auto;
+}
+
+.playlist-embeds iframe {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 500 / 275;
+    border: 0;
+}
+
+.playlist-embeds .playlist-page__back {
+    margin-top: 8px;
+}
+
+/* Réglez ici la hauteur commune de tous les lecteurs TIDAL. */
+.playlist-page--tidal .playlist-embeds iframe {
+    height: 305px;
+    aspect-ratio: auto;
+}
+
+/* Réglez ici la hauteur commune de tous les lecteurs Spotify. */
+.playlist-page--spotify .playlist-embeds iframe {
+    height: 365px;
+    aspect-ratio: auto;
+}
+
+/* Réglez ici la hauteur commune de tous les lecteurs Qobuz. */
+.playlist-page--qobuz .playlist-embeds iframe {
+    height: 290px;
+    aspect-ratio: auto;
+}
+
+.playlist-embed__title {
+    margin: 8px 0 -8px;
+    color: #fff;
+    font-family: "Listen", sans-serif;
+    font-size: 20px;
+    font-weight: normal;
+    text-align: left;
+}
+
+@media (max-width: 520px) {
+    .playlist-page--embeds {
+        padding: 24px 0;
+    }
+
+    .playlist-embeds {
+        width: 90vw;
+        min-width: 0;
+        max-width: 500px;
+    }
+
+    .playlist-embeds iframe {
+        width: 100% !important;
+        max-width: 100%;
+        min-width: 0;
+    }
+}
+
+@media (min-width: 521px) {
+    .playlist-embeds {
+        max-width: 599px;
+    }
+}
+
+
+
+
+
+
