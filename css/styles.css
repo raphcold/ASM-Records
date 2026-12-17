@@ -214,6 +214,8 @@ body {
 .playlist-page--tidal .playlist-embeds iframe {
     height: 305px;
     aspect-ratio: auto;
+    background-color: #000;
+    color-scheme: dark !important;
 }
 
 /* Réglez ici la hauteur commune de tous les lecteurs Spotify. */
