@@ -192,7 +192,9 @@ body {
 .playlist-embeds {
     display: grid;
     gap: 24px;
-    width: min(90%, 500px);
+    width: 40%;
+    min-width: 500px;
+    max-width: none;
     margin: 0 auto;
 }
 
@@ -221,10 +223,6 @@ body {
 }
 
 /* Réglez ici la hauteur commune de tous les lecteurs Qobuz. */
-.playlist-page--qobuz .playlist-embeds {
-    width: min(90%, 500px);
-}
-
 .playlist-page--qobuz .playlist-embeds iframe {
     height: 290px;
     aspect-ratio: auto;
@@ -244,9 +242,9 @@ body {
         padding: 24px 0;
     }
 
-    .playlist-embeds,
-    .playlist-page--qobuz .playlist-embeds {
+    .playlist-embeds {
         width: 90vw;
+        min-width: 0;
         max-width: 500px;
     }
 
@@ -254,6 +252,12 @@ body {
         width: 100% !important;
         max-width: 100%;
         min-width: 0;
+    }
+}
+
+@media (min-width: 521px) {
+    .playlist-page--tidal .playlist-embeds {
+        max-width: 599px;
     }
 }
 
