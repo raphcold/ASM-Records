@@ -256,7 +256,7 @@ body {
 }
 
 @media (min-width: 521px) {
-    .playlist-page--tidal .playlist-embeds {
+    .playlist-embeds {
         max-width: 599px;
     }
 }
