@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
-<?xml-stylesheet type="text/css" href="logo.css"?>
 <svg
    width="184.52547mm"
    height="71.847771mm"
@@ -9,6 +8,58 @@
    id="svg1"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
+  <style>
+    .logo-asm {
+      opacity: 0;
+      filter: blur(4px);
+      animation: logo-reveal 1.2s ease-in 0.2s forwards;
+    }
+
+    .record-letter {
+      opacity: 0;
+      animation: letter-reveal 0.6s linear forwards;
+    }
+
+    #R { animation-delay: 1.5s; }
+    #E { animation-delay: 1.65s; }
+    #C { animation-delay: 1.8s; }
+    #O { animation-delay: 1.95s; }
+    #R2 { animation-delay: 2.1s; }
+    #D { animation-delay: 2.25s; }
+    #S { animation-delay: 2.4s; }
+
+    .logo-contour {
+      stroke-dasharray: 1;
+      stroke-dashoffset: 1;
+      animation: draw-contour 3.5s cubic-bezier(0.65, 0, 0, 1) 1s forwards;
+    }
+
+    @keyframes logo-reveal {
+      to { opacity: 1; filter: blur(0); }
+    }
+
+    @keyframes letter-reveal {
+      to { opacity: 1; }
+    }
+
+    @keyframes draw-contour {
+      to { stroke-dashoffset: 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .logo-asm,
+      .record-letter {
+        animation: none;
+        filter: none;
+        opacity: 1;
+      }
+
+      .logo-contour {
+        animation: none;
+        stroke-dashoffset: 0;
+      }
+    }
+  </style>
   <defs
      id="defs1" />
   <g
@@ -69,9 +120,10 @@ class="record-letter" />
 class="record-letter"/>
     </g>
     <path
-       style="fill:#ffffff;fill-opacity:0;stroke:#ffffff;stroke-width:0.992859;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:#ffffff;fill-opacity:0;stroke:#ffffff;stroke-width:0.992859;stroke-opacity:1"
        d="m 1631.889,2652.6999 v -70.85 h 183.5326 v 70.8549 z"
-       id="contour" 
+       id="contour"
+       pathLength="1"
 class="logo-element logo-contour"
 />
   </g>
