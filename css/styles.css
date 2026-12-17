@@ -15,7 +15,7 @@ body {
     height: 200px;
 }
 
-@media (min-width: 521px) {
+@media (min-width: 720px) {
     .spacer2 {
         height: 180px;
     }
