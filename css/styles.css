@@ -171,11 +171,14 @@ body {
     align-items: center;
     justify-content: center;
     border-radius: 8px;
-    /* Le bref délai au retour évite un clignotement entre deux logos. */
-    transition: transform 300ms ease, opacity 300ms ease 50ms;
 }
 
-@media (hover: hover) {
+@media (min-width: 720px) and (hover: hover) {
+    .streaming-platforms a {
+        /* Le bref délai au retour évite un clignotement entre deux logos. */
+        transition: transform 300ms ease, opacity 300ms ease 50ms;
+    }
+
     .streaming-platforms:has(a:hover) a:not(:hover) {
         opacity: 0;
         transition-delay: 0s, 0s;
