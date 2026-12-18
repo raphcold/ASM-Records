@@ -207,6 +207,21 @@ body {
 
     .streaming-platforms a {
         min-width: 0;
+        transition: transform 120ms ease, opacity 120ms ease;
+    }
+
+    .streaming-platforms a:active {
+        opacity: 0.75;
+        transform: scale(0.96);
+    }
+
+    .support-button {
+        transition: background-color 0.3s ease, color 0.3s ease, transform 120ms ease, opacity 120ms ease;
+    }
+
+    .support-button:active {
+        opacity: 0.75;
+        transform: scale(0.96);
     }
 }
 
