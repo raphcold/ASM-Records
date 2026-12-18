@@ -15,11 +15,30 @@ body {
     height: 200px;
 }
 
+.spacer1 {
+        height: 20px;
+    }
+
 @media (min-width: 720px) {
     .spacer2 {
         height: 180px;
     }
 }
+
+@media (max-width: 719px) {
+    .spacer2 {
+        height: 100px;
+    }
+    .spacer {
+    height: 30px;
+}
+  .spacer1 {
+    height: 100px;
+    }
+}
+
+
+
 
 
 .contact {
@@ -99,9 +118,10 @@ body {
 .streaming-platforms {
     box-sizing: border-box;
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: center;
-    gap: 24px;
+    gap: 60px;
     width: 100%;
     max-width: 720px;
     margin: 28px auto 0;
@@ -111,13 +131,34 @@ body {
 }
 
 .streaming-platforms {
-    --logo-size: 150px; /* change uniquement cette valeur */
+    /* Réglez indépendamment la largeur de chaque logo ici. */
+    --spotify-logo-size: 40px;
+    --tidal-logo-size: 150px;
+    --youtube-logo-size: 160px;
+    --qobuz-logo-size: 100px;
 }
 
-.streaming-platforms img {
-    width: var(--logo-size);
-    height: calc(var(--logo-size) * 0.54);
+.streaming-platforms .platform-logo {
+    width: var(--platform-logo-size);
+    max-width: 100%;
+    height: auto;
     object-fit: contain;
+}
+
+.streaming-platforms .platform-logo--spotify {
+    --platform-logo-size: var(--spotify-logo-size);
+}
+
+.streaming-platforms .platform-logo--tidal {
+    --platform-logo-size: var(--tidal-logo-size);
+}
+
+.streaming-platforms .platform-logo--youtube {
+    --platform-logo-size: var(--youtube-logo-size);
+}
+
+.streaming-platforms .platform-logo--qobuz {
+    --platform-logo-size: var(--qobuz-logo-size);
 }
 
 .streaming-platforms a {
@@ -125,16 +166,19 @@ body {
     align-items: center;
     justify-content: center;
     border-radius: 8px;
-    transition: transform 300ms ease, opacity 300ms ease;
+    /* Le bref délai au retour évite un clignotement entre deux logos. */
+    transition: transform 300ms ease, opacity 300ms ease 30ms;
 }
 
 @media (hover: hover) {
-    .streaming-platforms:hover a:not(:hover) {
+    .streaming-platforms:has(a:hover) a:not(:hover) {
         opacity: 0;
+        transition-delay: 0s, 0s;
     }
 
     .streaming-platforms a:hover {
         transform: scale(1.04);
+        transition-delay: 0s, 0s;
     }
 }
 
@@ -145,13 +189,16 @@ body {
 
 @media (max-width: 719px) {
     .streaming-platforms {
-        --logo-size: min(150px, calc((100vw - 48px) / 2));
         display: grid;
-        grid-template-columns: repeat(2, var(--logo-size));
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         justify-content: center;
         gap: 16px;
         max-width: none;
         padding: 0 16px;
+    }
+
+    .streaming-platforms a {
+        min-width: 0;
     }
 }
 
