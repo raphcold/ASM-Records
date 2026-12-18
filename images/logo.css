@@ -63,18 +63,30 @@
 }
 
 .logo-contour {
-    /* Le périmètre du rectangle fait environ 509 unités SVG. */
-    animation: contourDraw 3.5s cubic-bezier(0.65, 0, 0, 1) 1s both;
+    /* Le périmètre du rectangle fait environ 509,77 unités SVG. */
+    stroke-linecap: square;
+    stroke-linejoin: miter;
+    animation:
+        contourDraw 3.5s cubic-bezier(0.65, 0, 0, 1) 1s both,
+        contourFinish 0s linear 4.5s forwards;
 }
 
 @keyframes contourDraw {
     from {
-        stroke-dasharray: 509;
-        stroke-dashoffset: 509;
+        stroke-dasharray: 510;
+        stroke-dashoffset: 510;
     }
 
     to {
-        stroke-dasharray: 509;
+        stroke-dasharray: 510;
+        stroke-dashoffset: 0;
+    }
+}
+
+/* À la toute fin, le tracé redevient continu : aucune jointure de tiret ne reste visible. */
+@keyframes contourFinish {
+    to {
+        stroke-dasharray: none;
         stroke-dashoffset: 0;
     }
 }
