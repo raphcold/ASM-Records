@@ -4,6 +4,9 @@
     const desktopMedia = window.matchMedia("(min-width: 720px)");
     const vinyl = document.querySelector(".vinyl-background");
     const rotator = document.querySelector("#vinyl-rotator");
+    const playlistRow = document.querySelector(".streaming-platforms");
+    const spacer2 = document.querySelector(".spacer2");
+    const vinylContainer = vinyl?.closest(".support-contact");
 
     if (!vinyl || !rotator) {
         return;
@@ -26,6 +29,22 @@
     let inertiaFrame = null;
 
     const isInteractive = () => desktopMedia.matches;
+
+    const positionVinylOnPlaylist = () => {
+        if (!playlistRow || !vinylContainer || !desktopMedia.matches) {
+            vinyl.style.removeProperty("--vinyl-playlist-center-y");
+            return;
+        }
+
+        const playlistBounds = playlistRow.getBoundingClientRect();
+        const containerBounds = vinylContainer.getBoundingClientRect();
+        const playlistCenterY = playlistBounds.top + playlistBounds.height / 2;
+
+        vinyl.style.setProperty(
+            "--vinyl-playlist-center-y",
+            `${playlistCenterY - containerBounds.top}px`
+        );
+    };
 
     const render = () => {
         rotator.setAttribute("transform", `rotate(${rotation} 627 627)`);
@@ -160,6 +179,17 @@
     vinyl.addEventListener("pointerup", endDrag);
     vinyl.addEventListener("pointercancel", endDrag);
 
-    desktopMedia.addEventListener("change", updateInteractivity);
+    const layoutObserver = new ResizeObserver(positionVinylOnPlaylist);
+
+    [playlistRow, spacer2, vinylContainer]
+        .filter(Boolean)
+        .forEach((element) => layoutObserver.observe(element));
+
+    window.addEventListener("resize", positionVinylOnPlaylist);
+    desktopMedia.addEventListener("change", () => {
+        updateInteractivity();
+        positionVinylOnPlaylist();
+    });
     updateInteractivity();
+    positionVinylOnPlaylist();
 })();

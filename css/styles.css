@@ -35,15 +35,12 @@ body {
 
 @media (min-width: 720px) {
     .spacer2 {
-        height: 180px;
+        height: 100px;
     }
 
     .support-contact .vinyl-background {
-        /*
-         * Le disque est ancré à .support-contact : ce décalage le place
-         * au centre vertical de la rangée des plateformes.
-         */
-        top: calc(50% - 284.64px);
+        /* La position est mesurée sur la rangée de plateformes par JS. */
+        top: var(--vinyl-playlist-center-y, 50%);
     }
 }
 
@@ -124,15 +121,12 @@ body {
 }
 
 .vinyl-background #reflets {
-    opacity: 0;
     transform-origin: 0 0;
-    animation:
-        vinylReflectionsSpin 3.6s forwards,
-        vinylReflectionsFadeIn 1.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    animation: vinylReflectionsSpin 3.6s forwards;
 }
 
 .vinyl-background.is-manually-rotated #reflets {
-    animation-play-state: paused, running;
+    animation-play-state: paused;
 }
 
 @keyframes vinylReflectionsSpin {
@@ -149,16 +143,6 @@ body {
 
     100% {
         transform: rotate(720deg);
-    }
-}
-
-@keyframes vinylReflectionsFadeIn {
-    from {
-        opacity: 0;
-    }
-
-    to {
-        opacity: 1;
     }
 }
 
@@ -352,10 +336,15 @@ body {
 
 .streaming-platforms {
     /* Réglez indépendamment la largeur de chaque logo ici. */
-    --spotify-logo-size: 40px;
-    --tidal-logo-size: 150px;
-    --youtube-logo-size: 160px;
+    --spotify-logo-size: 45px;
+    --tidal-logo-size: 160px;
+    --youtube-logo-size: 187px;
     --qobuz-logo-size: 100px;
+    --tidal-tap-height: 42px;
+    --youtube-tap-height: 64px;
+    --spotify-tap-height: 45px;
+    --qobuz-tap-width: 90px;
+    --qobuz-tap-height: 48px;
 }
 
 .streaming-platforms .platform-logo {
@@ -398,6 +387,27 @@ body {
             filter 280ms ease;
     }
 
+    /*
+     * Les SVG sont carrés pour stabiliser leur animation. Ces découpes
+     * retirent de chaque lien ses marges transparentes : le survol commence
+     * près du logo visible, sans modifier son rendu.
+     */
+    .streaming-platforms a:has(.platform-logo--tidal) {
+        clip-path: inset(38% 0);
+    }
+
+    .streaming-platforms a:has(.platform-logo--youtube) {
+        clip-path: inset(32% 0);
+    }
+
+    .streaming-platforms a:has(.platform-logo--spotify) {
+        clip-path: inset(2%);
+    }
+
+    .streaming-platforms a:has(.platform-logo--qobuz) {
+        clip-path: inset(28% 2%);
+    }
+
     .streaming-platforms:has(a:hover) a:not(:hover) {
         opacity: 0.28;
         filter: saturate(0.7);
@@ -435,20 +445,15 @@ body {
         max-width: none;
         margin-top: 22px;
         padding: 0 20px;
-        --spotify-logo-size: 30px;
-        --tidal-logo-size: 110px;
-        --youtube-logo-size: 122px;
-        --qobuz-logo-size: 76px;
-    }
-
-    .streaming-platforms a {
-        min-width: 0;
-        transition: transform 120ms ease, opacity 120ms ease;
-    }
-
-    .streaming-platforms a:active {
-        opacity: 0.75;
-        transform: scale(0.96);
+        --spotify-logo-size: 34px;
+        --tidal-logo-size: 120px;
+        --youtube-logo-size: 130px;
+        --qobuz-logo-size: 82px;
+        --tidal-tap-height: 35px;
+        --youtube-tap-height: 48px;
+        --spotify-tap-height: 34px;
+        --qobuz-tap-width: 76px;
+        --qobuz-tap-height: 41px;
     }
 
     .support-button {
@@ -467,6 +472,50 @@ body {
         margin: 0 16px;
         font-size: 17px;
         line-height: 1.4;
+    }
+}
+
+/* Les zones de tap suivent le type d’interaction, y compris sur tablette. */
+@media (max-width: 719px), (hover: none) and (pointer: coarse) {
+    .streaming-platforms a {
+        position: relative;
+        align-self: center;
+        justify-self: center;
+        min-width: 0;
+        transition: transform 120ms ease, opacity 120ms ease;
+    }
+
+    .streaming-platforms a:has(.platform-logo--tidal) {
+        width: var(--tidal-logo-size);
+        height: var(--tidal-tap-height);
+    }
+
+    .streaming-platforms a:has(.platform-logo--youtube) {
+        width: var(--youtube-logo-size);
+        height: var(--youtube-tap-height);
+    }
+
+    .streaming-platforms a:has(.platform-logo--spotify) {
+        width: var(--spotify-logo-size);
+        height: var(--spotify-tap-height);
+    }
+
+    .streaming-platforms a:has(.platform-logo--qobuz) {
+        width: var(--qobuz-tap-width);
+        height: var(--qobuz-tap-height);
+    }
+
+    .streaming-platforms .platform-logo {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        pointer-events: none;
+        transform: translate(-50%, -50%);
+    }
+
+    .streaming-platforms a:active {
+        opacity: 0.75;
+        transform: scale(0.96);
     }
 }
 
