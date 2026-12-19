@@ -2,11 +2,12 @@
     "use strict";
 
     const EMAIL_ADDRESS = "contact@asm-records.com";
-    const desktopMedia = window.matchMedia("(min-width: 720px)");
     const contact = document.querySelector(".contact");
-    const emailSvg = document.querySelector(".contact__email-svg");
+    const emailSvgs = document.querySelectorAll(
+        ".contact__email-svg, .contact__email-mobile-svg"
+    );
 
-    if (!contact || !emailSvg) {
+    if (!contact || emailSvgs.length === 0) {
         return;
     }
 
@@ -35,14 +36,10 @@
 
         feedbackTimeout = window.setTimeout(() => {
             contact.classList.remove("is-copied");
-    }, 900);
+        }, 900);
     };
 
     const copyEmail = async () => {
-        if (!desktopMedia.matches) {
-            return;
-        }
-
         try {
             if (navigator.clipboard?.writeText) {
                 await navigator.clipboard.writeText(EMAIL_ADDRESS);
@@ -58,5 +55,7 @@
         showCopiedFeedback();
     };
 
-    emailSvg.addEventListener("click", copyEmail);
+    emailSvgs.forEach((emailSvg) => {
+        emailSvg.addEventListener("click", copyEmail);
+    });
 })();

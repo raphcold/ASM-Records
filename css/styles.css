@@ -266,6 +266,10 @@ body {
     display: none;
 }
 
+.contact__email-mobile-svg {
+    display: none;
+}
+
 .contact__copy-check {
     display: none;
 }
@@ -435,6 +439,43 @@ body {
     .logo {
         width: clamp(180px, 52vw, 220px);
         height: auto;
+    }
+
+    .contact__text {
+        display: none;
+    }
+
+    .contact__email-mobile-svg {
+        display: block;
+        width: 240px;
+        max-width: calc(100vw - 32px);
+        height: auto;
+        -webkit-user-drag: none;
+        transition: opacity 220ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .contact__copy-check {
+        position: absolute;
+        top: calc(50% + 0px);
+        left: 50%;
+        display: block;
+        width: 18px;
+        height: 18px;
+        opacity: 0;
+        pointer-events: none;
+        transform: translate(-50%, -50%) scale(0.7);
+        transition:
+            opacity 220ms cubic-bezier(0.16, 1, 0.3, 1),
+            transform 220ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .contact.is-copied .contact__email-mobile-svg {
+        opacity: 0;
+    }
+
+    .contact.is-copied .contact__copy-check {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1);
     }
 
     .streaming-platforms {
