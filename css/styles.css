@@ -9,6 +9,7 @@ body {
     margin: 0 auto;
     background-color: #000;
     color: #fff;
+    overflow-x: hidden;
 }
 
 .spacer {
@@ -68,6 +69,73 @@ body {
     }
 }
 
+.support-contact {
+    position: relative;
+    display: grid;
+    grid-template-rows: 44px 44px;
+    align-items: center;
+    justify-items: center;
+    row-gap: 18px;
+    width: 100%;
+    margin: 30px auto 0;
+}
+
+.vinyl-background {
+    position: absolute;
+    z-index: 0;
+    top: 50%;
+    left: 50%;
+    width: 1103.6px;
+    height: 1103.6px;
+    max-width: none;
+    opacity: 0.15;
+    pointer-events: none;
+    user-select: none;
+    -webkit-user-select: none;
+    transform: translate(-50%, -50%);
+    animation:
+        vinylSpin 3.6s forwards,
+        vinylFadeIn 1.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes vinylSpin {
+    0% {
+        transform: translate(-50%, -50%) rotate(0deg);
+        animation-timing-function: linear;
+    }
+
+    /* Le logo ASM démarre son apparition à 0,2 s (logo.css). */
+    5.556% {
+        transform: translate(-50%, -50%) rotate(180deg);
+        animation-timing-function: cubic-bezier(0.12, 0.58, 0.25, 1);
+    }
+
+    100% {
+        transform: translate(-50%, -50%) rotate(720deg);
+    }
+}
+
+@keyframes vinylFadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 0.15;
+    }
+}
+
+.support-contact > :not(.vinyl-background) {
+    position: relative;
+    z-index: 1;
+}
+
+.logo,
+.streaming-platforms {
+    position: relative;
+    z-index: 1;
+}
+
 
 .support-button {
     position: relative;
@@ -78,7 +146,7 @@ body {
     justify-content: center;
     width: 155px;
     min-height: 44px;
-    margin: 30px auto;
+    margin: 0;
     padding: 11px 20px;
     overflow: hidden;
     background:
@@ -153,6 +221,10 @@ body {
 }
 
 .contact {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
     text-align: center;
     color: #ffffff;
     max-width: 700px;
@@ -161,7 +233,7 @@ body {
 }
 
 .contact p {
-
+    margin: 0;
     font-size: 21px;
     color: #ffffff;
     font-family: "Listen", sans-serif;
@@ -260,6 +332,11 @@ body {
 }
 
 @media (max-width: 719px) {
+    .vinyl-background {
+        width: 850px;
+        height: 850px;
+    }
+
     .logo {
         width: clamp(180px, 52vw, 220px);
         height: auto;
@@ -291,7 +368,7 @@ body {
 
     .support-button {
         width: 176px;
-        margin: 26px auto;
+        margin: 0;
         padding: 10px 16px;
         font-size: 13px;
     }
@@ -302,7 +379,7 @@ body {
     }
 
     .contact p {
-        margin: 0 16px 24px;
+        margin: 0 16px;
         font-size: 17px;
         line-height: 1.4;
     }
