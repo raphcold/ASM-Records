@@ -2,29 +2,27 @@
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 
 <svg
-   width="184.52547mm"
-   height="71.847771mm"
-   viewBox="0 0 184.52547 71.847769"
+   width="512"
+   height="512"
+   viewBox="0 0 512 512"
    version="1.1"
    id="svg1"
+   xml:space="preserve"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
   <defs
      id="defs1" />
-  <style type="text/css">
-    .favicon-mark * { fill: #000 !important; }
-    .favicon-mark #contour { stroke: #000 !important; }
-
-    @media (prefers-color-scheme: dark) {
-      .favicon-mark * { fill: #fff !important; }
-      .favicon-mark #contour { stroke: #fff !important; }
-    }
-  </style>
   <g
-     id="layer1"
-     class="favicon-mark"
-     transform="translate(-1631.3926,-2581.3535)"
-     style="fill:#ffffff">
+     id="layer1"><rect
+       style="fill:#000000;stroke:none;stroke-width:0.656423"
+       id="rect1"
+       width="512"
+       height="512"
+       x="5.2180482e-15"
+       y="5.2180482e-15" /><g
+       id="layer1-4"
+       transform="matrix(2.5883499,0,0,2.5883499,-4205.423,-6518.4296)"
+       style="fill:#ffffff">
     <path
        style="font-weight:300;font-stretch:semi-expanded;font-size:17.3333px;line-height:0;font-family:Melete;-inkscape-font-specification:'Melete Light Semi-Expanded';letter-spacing:-9.72674px;word-spacing:0px;white-space:pre;display:inline;fill:#ffffff"
        d="m 70.86246,426.84061 h 1.351997 v -0.19933 L 63.279141,414.70731 H 62.16981 l -8.935316,11.93397 v 0.19933 h 1.334664 l 8.137984,-10.87664 z m 14.262555,-12.1333 H 74.205036 c -2.426662,0 -3.223994,0.79733 -3.223994,3.22399 v 0.11267 c 0,2.42666 0.797332,3.22399 3.223994,3.22399 h 8.224651 c 1.828663,0 2.175329,0.34667 2.175329,2.17533 v 0.0867 c 0,1.82867 -0.346666,2.17533 -2.175329,2.17533 H 70.833709 v 1.13533 h 11.760644 c 2.426662,0 3.223994,-0.79733 3.223994,-3.22399 v -0.26 c 0,-2.41799 -0.797332,-3.22399 -3.223994,-3.22399 h -8.22465 c -1.819997,0 -2.17533,-0.34667 -2.17533,-2.14933 0,-1.794 0.355333,-2.14066 2.17533,-2.14066 h 10.755312 z m 19.549215,0 h -1.29133 l -8.311321,6.38732 -8.319984,-6.38732 h -1.637997 v 0.19933 l 9.715315,7.45332 h 0.450665 l 8.181322,-6.31799 v 10.79864 h 1.21333 z"
@@ -41,5 +39,5 @@
        style="fill:#ffffff;fill-opacity:0;stroke:#ffffff;stroke-width:0.992859;stroke-dasharray:none;stroke-opacity:1"
        d="m 1631.889,2652.6999 v -70.85 h 183.5326 v 70.8549 z"
        id="contour" />
-  </g>
+  </g></g>
 </svg>

@@ -1,11 +1,9 @@
 .logo-asm
  {
     opacity: 0;
-    filter: blur(var(--blur-start, 3px));
 
     animation:
-        logoOpacity var(--opacity-duration, 1.2s) var(--opacity-easing, ease-in) forwards,
-        logoBlur 1.2s linear forwards;
+        logoOpacity var(--opacity-duration, 1.2s) var(--opacity-easing, ease-in) forwards;
 
     animation-delay: var(--delay, 0s);
 }
@@ -13,9 +11,8 @@
 /* Paramètres individuels */
 
 .logo-asm {
-    --delay: 0.2s;
+    --delay: 0.5s;
     --opacity-start: 0;
-    --blur-start: 4px;
 }
 
 /* Opacité */
@@ -25,16 +22,6 @@
     }
     to {
         opacity: 1;
-    }
-}
-
-/* Flou */
-@keyframes logoBlur {
-    from {
-        filter: blur(var(--blur-start, 3px));
-    }
-    to {
-        filter: blur(0);
     }
 }
 

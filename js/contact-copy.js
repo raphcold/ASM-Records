@@ -35,7 +35,7 @@
 
         feedbackTimeout = window.setTimeout(() => {
             contact.classList.remove("is-copied");
-    }, 500);
+    }, 900);
     };
 
     const copyEmail = async () => {
