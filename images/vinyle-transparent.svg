@@ -1,44 +1,19 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <svg
-   width="1103.6"
-   height="1103.6"
-   viewBox="0 0 1103.6 1103.6"
+   width="1254"
+   height="1254"
+   viewBox="0 0 1254 1254"
    version="1.1"
    id="svg69"
-   sodipodi:docname="vinyle-transparent.svg"
-   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
-   xmlns:svg="http://www.w3.org/2000/svg"
-   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-   xmlns:cc="http://creativecommons.org/ns#"
-   xmlns:dc="http://purl.org/dc/elements/1.1/">
+   xmlns:svg="http://www.w3.org/2000/svg">
   <defs
      id="defs69" />
-  <sodipodi:namedview
-     id="namedview69"
-     pagecolor="#505050"
-     bordercolor="#eeeeee"
-     borderopacity="1"
-     inkscape:showpageshadow="0"
-     inkscape:pageopacity="0"
-     inkscape:pagecheckerboard="0"
-     inkscape:deskcolor="#505050"
-     inkscape:zoom="0.90132406"
-     inkscape:cx="553.62996"
-     inkscape:cy="522.00981"
-     inkscape:window-width="2158"
-     inkscape:window-height="1186"
-     inkscape:window-x="0"
-     inkscape:window-y="0"
-     inkscape:window-maximized="0"
-     inkscape:current-layer="etiquette" />
   <title
      id="title1">Disque vinyle — traits blancs sur fond transparent</title>
   <g
      id="vinyle"
-     transform="translate(551.8,551.8)"
+     transform="translate(627,627)"
      fill="none"
      stroke="#ffffff">
     <g
@@ -397,13 +372,4 @@
          cy="0" />
     </g>
   </g>
-  <metadata
-     id="metadata1">
-    <rdf:RDF>
-      <cc:Work
-         rdf:about="">
-        <dc:title>Disque vinyle — traits blancs sur fond transparent</dc:title>
-      </cc:Work>
-    </rdf:RDF>
-  </metadata>
 </svg>
