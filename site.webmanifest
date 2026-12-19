@@ -2,7 +2,7 @@
   "id": "/",
   "name": "ASM Records",
   "short_name": "ASM",
-  "description": "Discover ASM Records on your preferred streaming platform.",
+  "description": "The official ASM Records website.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

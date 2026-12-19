@@ -116,12 +116,23 @@ body {
     transform: translate(-50%, -50%);
 }
 
+@media (min-width: 720px) {
+    .vinyl-background.vinyl-background--interactive {
+        pointer-events: auto;
+        touch-action: none;
+    }
+}
+
 .vinyl-background #reflets {
     opacity: 0;
     transform-origin: 0 0;
     animation:
         vinylReflectionsSpin 3.6s forwards,
         vinylReflectionsFadeIn 1.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.vinyl-background.is-manually-rotated #reflets {
+    animation-play-state: paused, running;
 }
 
 @keyframes vinylReflectionsSpin {
@@ -247,6 +258,7 @@ body {
 }
 
 .contact {
+    position: relative;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -270,6 +282,10 @@ body {
     display: none;
 }
 
+.contact__copy-check {
+    display: none;
+}
+
 @media (min-width: 720px) {
     .contact__text {
         display: none;
@@ -280,6 +296,32 @@ body {
         width: 280px;
         max-width: 100%;
         height: auto;
+        -webkit-user-drag: none;
+        transition: opacity 220ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .contact__copy-check {
+        position: absolute;
+        top: calc(50% + 11px);
+        left: 50%;
+        display: block;
+        width: 18px;
+        height: 18px;
+        opacity: 0;
+        pointer-events: none;
+        transform: translate(-50%, -50%) scale(0.7);
+        transition:
+            opacity 220ms cubic-bezier(0.16, 1, 0.3, 1),
+            transform 220ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .contact.is-copied .contact__email-svg {
+        opacity: 0;
+    }
+
+    .contact.is-copied .contact__copy-check {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1);
     }
 }
 
@@ -410,7 +452,7 @@ body {
     }
 
     .support-button {
-        width: 176px;
+        width: 155px;
         margin: 0;
         padding: 10px 16px;
         font-size: 13px;
