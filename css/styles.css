@@ -376,6 +376,7 @@ body {
     }
 
     .contact__email-hit-area path {
+        cursor: pointer;
         pointer-events: stroke;
     }
 
@@ -413,6 +414,18 @@ body {
     margin: 0 auto;
     cursor: default;
     pointer-events: none;
+}
+
+@media (min-width: 720px) {
+    .logo {
+        pointer-events: auto;
+        touch-action: manipulation;
+    }
+
+    .logo:focus-visible {
+        outline: 1px solid #fff;
+        outline-offset: 6px;
+    }
 }
 
 .streaming-platforms {
@@ -654,6 +667,22 @@ body {
     .streaming-platforms a:active {
         opacity: 0.75;
         transform: scale(0.96);
+    }
+
+    .contact__email-svg,
+    .contact__email-mobile-svg {
+        transition: transform 120ms ease, opacity 120ms ease;
+    }
+
+    .contact:not(.is-copied):has(.contact__email-mobile-svg:active) .contact__email-mobile-svg,
+    .contact:not(.is-copied):has(.contact__email-hit-area path:active) .contact__email-svg {
+        opacity: 0.75;
+        transform: scale(0.96);
+    }
+
+    .contact:has(.contact__email-hit-area path:active) .contact__email-hit-area {
+        transition: transform 120ms ease;
+        transform: translate(-50%, -50%) scale(0.96);
     }
 }
 
