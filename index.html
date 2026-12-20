@@ -26,7 +26,7 @@
     <meta name="twitter:title" content="ASM Records">
     <meta name="twitter:description" content="The official ASM Records website.">
     <meta name="twitter:image" content="https://asm-records.com/images/og-image.png">
-    <link rel="stylesheet" href="css/styles.css?v=5">
+    <link rel="stylesheet" href="css/styles.css?v=9">
     <link rel="preload"
       href="fonts/listen.ttf"
       as="font"
@@ -448,7 +448,10 @@
        href="https://buy.stripe.com/7sYeVcbsy8F49fgbrc1Nu01"
        target="_blank"
        rel="noopener noreferrer">
-        Support this work
+        <span class="support-button__key">
+            <span class="support-button__label">Support this work</span>
+            <span class="support-button__led" aria-hidden="true"></span>
+        </span>
     </a>
 
     <section class="contact">
@@ -463,10 +466,11 @@
              viewBox="0 0 132.36293 18.563807"
              aria-hidden="true"
              focusable="false">
-            <path d="M 4 3 Q 66.181465 29 128.36293 3"
+            <path d="M 1 2.5 Q 66.181465 25.5 131.36293 2.5"
                   fill="none"
                   stroke="transparent"
-                  stroke-width="9.5" />
+                  stroke-width="16"
+                  stroke-linecap="round" />
         </svg>
         <img class="contact__copy-check"
              src="images/check.svg"
@@ -477,6 +481,7 @@
 
 <script src="js/vinyl-drag.js?v=3" defer></script>
 <script src="js/contact-copy.js?v=4" defer></script>
+<script src="js/support-button.js?v=2" defer></script>
 
  
 </body>
