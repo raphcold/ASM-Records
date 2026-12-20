@@ -3,11 +3,11 @@
 
     const EMAIL_ADDRESS = "contact@asm-records.com";
     const contact = document.querySelector(".contact");
-    const emailSvgs = document.querySelectorAll(
-        ".contact__email-svg, .contact__email-mobile-svg"
+    const emailCopyTargets = document.querySelectorAll(
+        ".contact__email-svg, .contact__email-mobile-svg, .contact__email-hit-area"
     );
 
-    if (!contact || emailSvgs.length === 0) {
+    if (!contact || emailCopyTargets.length === 0) {
         return;
     }
 
@@ -55,7 +55,7 @@
         showCopiedFeedback();
     };
 
-    emailSvgs.forEach((emailSvg) => {
-        emailSvg.addEventListener("click", copyEmail);
+    emailCopyTargets.forEach((emailCopyTarget) => {
+        emailCopyTarget.addEventListener("click", copyEmail);
     });
 })();

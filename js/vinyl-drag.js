@@ -18,6 +18,7 @@
     const MINIMUM_VELOCITY = 0.002;
     const MAXIMUM_VELOCITY = 1.2;
     const LABEL_RADIUS = 191;
+    const VINYL_RADIUS = 550;
     const SVG_VIEWBOX_SIZE = 1254;
 
     let dragging = false;
@@ -78,6 +79,16 @@
         return Math.atan2(y, x);
     };
 
+    const isWithinVinyl = (event) => {
+        const bounds = vinyl.getBoundingClientRect();
+        const x = event.clientX - (bounds.left + bounds.width / 2);
+        const y = event.clientY - (bounds.top + bounds.height / 2);
+        const radiusX = (VINYL_RADIUS / SVG_VIEWBOX_SIZE) * bounds.width;
+        const radiusY = (VINYL_RADIUS / SVG_VIEWBOX_SIZE) * bounds.height;
+
+        return (x / radiusX) ** 2 + (y / radiusY) ** 2 <= 1;
+    };
+
     const isWithinLabel = (event) => {
         const bounds = vinyl.getBoundingClientRect();
         const x = event.clientX - (bounds.left + bounds.width / 2);
@@ -134,7 +145,12 @@
     };
 
     vinyl.addEventListener("pointerdown", (event) => {
-        if (!isInteractive() || event.button !== 0 || isWithinLabel(event)) {
+        if (
+            !isInteractive() ||
+            event.button !== 0 ||
+            !isWithinVinyl(event) ||
+            isWithinLabel(event)
+        ) {
             return;
         }
 
@@ -154,6 +170,11 @@
 
     vinyl.addEventListener("pointermove", (event) => {
         if (!dragging || event.pointerId !== pointerId) {
+            return;
+        }
+
+        if (!isWithinVinyl(event)) {
+            endDrag(event);
             return;
         }
 

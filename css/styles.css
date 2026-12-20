@@ -266,6 +266,10 @@ body {
     display: none;
 }
 
+.contact__email-hit-area {
+    display: none;
+}
+
 .contact__email-mobile-svg {
     display: none;
 }
@@ -284,8 +288,26 @@ body {
         width: 280px;
         max-width: 100%;
         height: auto;
+        pointer-events: none;
         -webkit-user-drag: none;
         transition: opacity 220ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .contact__email-hit-area {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        display: block;
+        width: 280px;
+        max-width: 100%;
+        height: auto;
+        aspect-ratio: 132.36293 / 18.563807;
+        pointer-events: none;
+        transform: translate(-50%, -50%);
+    }
+
+    .contact__email-hit-area path {
+        pointer-events: stroke;
     }
 
     .contact__copy-check {
@@ -329,7 +351,7 @@ body {
     flex-wrap: wrap;
     align-items: center;
     justify-content: center;
-    gap: 60px;
+    gap: 50px;
     width: 100%;
     max-width: 720px;
     margin: 28px auto 0;
@@ -346,6 +368,7 @@ body {
     --qobuz-logo-size: 100px;
     --tidal-tap-height: 42px;
     --youtube-tap-height: 64px;
+    --spotify-tap-width: 45px;
     --spotify-tap-height: 45px;
     --qobuz-tap-width: 90px;
     --qobuz-tap-height: 48px;
@@ -492,6 +515,7 @@ body {
         --qobuz-logo-size: 82px;
         --tidal-tap-height: 35px;
         --youtube-tap-height: 48px;
+        --spotify-tap-width: 44px;
         --spotify-tap-height: 34px;
         --qobuz-tap-width: 76px;
         --qobuz-tap-height: 41px;
@@ -516,6 +540,17 @@ body {
     }
 }
 
+/*
+ * Sur grand écran tactile, les liens ont une zone de tap resserrée. Leur
+ * hauteur plus petite ne doit toutefois pas réduire la rangée : le vinyle
+ * et les éléments suivants gardent ainsi exactement la géométrie desktop.
+ */
+@media (min-width: 720px) and (hover: none) and (pointer: coarse) {
+    .streaming-platforms {
+        min-height: var(--youtube-logo-size);
+    }
+}
+
 /* Les zones de tap suivent le type d’interaction, y compris sur tablette. */
 @media (max-width: 719px), (hover: none) and (pointer: coarse) {
     .streaming-platforms a {
@@ -537,7 +572,7 @@ body {
     }
 
     .streaming-platforms a:has(.platform-logo--spotify) {
-        width: var(--spotify-logo-size);
+        width: var(--spotify-tap-width);
         height: var(--spotify-tap-height);
     }
 
