@@ -11,6 +11,13 @@
     font-display: swap;
 }
 
+@font-face {
+    font-family: "Helvetica Neue Italic";
+    src: url("../fonts/HelveticaNeueItalic.ttf") format("truetype");
+    font-style: italic;
+    font-display: swap;
+}
+
 
 html,
 body {
@@ -242,9 +249,10 @@ body {
 .support-button__label {
     position: relative;
     color: #e4e3df;
-    font-family: "Listen", sans-serif;
+    font-family: "Helvetica Neue Italic", sans-serif;
     font-size: 12px;
-    font-weight: normal;
+    font-weight: 400;
+    font-style: italic;
     letter-spacing: 1.55px;
     text-shadow: 0 1px 2px #000;
     text-transform: uppercase;
