@@ -34,6 +34,7 @@
     const positionVinylOnPlaylist = () => {
         if (!playlistRow || !vinylContainer || !desktopMedia.matches) {
             vinyl.style.removeProperty("--vinyl-playlist-center-y");
+            vinyl.classList.remove("vinyl-background--positioned");
             return;
         }
 
@@ -45,6 +46,7 @@
             "--vinyl-playlist-center-y",
             `${playlistCenterY - containerBounds.top}px`
         );
+        vinyl.classList.add("vinyl-background--positioned");
     };
 
     const render = () => {
