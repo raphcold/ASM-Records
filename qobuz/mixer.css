@@ -126,6 +126,7 @@
 
 /* Les deux molettes circulaires restent décoratives sur écran tactile. */
 @media (hover: none) and (pointer: coarse) {
+    .asm-mixer .slider,
     .asm-mixer .tone,
     .asm-mixer .contrast {
         pointer-events: none;

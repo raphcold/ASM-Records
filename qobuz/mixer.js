@@ -34,6 +34,14 @@
         const find = selector => root.querySelector(selector);
         const frame = find('iframe');
         const url = frame.src;
+        const openPlaylist = find('[data-key="open"]');
+
+        if (playlistName) {
+            find('.console').setAttribute('aria-label', `Lecteur ASM-Mixer : ${playlistName}`);
+            frame.title = `Playlist Qobuz : ${playlistName}`;
+            openPlaylist.setAttribute('aria-label', `Ouvrir la playlist ${playlistName} dans un nouvel onglet`);
+        }
+
         const [light, color, contrast] = root.querySelectorAll('input');
         const dials = [
             {
@@ -228,12 +236,13 @@
         }
 
         const touchOnly = window.matchMedia('(hover: none) and (pointer: coarse)');
-        const setDialAvailability = () => {
+        const setTouchControlAvailability = () => {
+            light.disabled = touchOnly.matches;
             color.disabled = touchOnly.matches;
             contrast.disabled = touchOnly.matches;
         };
-        touchOnly.addEventListener('change', setDialAvailability);
-        setDialAvailability();
+        touchOnly.addEventListener('change', setTouchControlAvailability);
+        setTouchControlAvailability();
 
         find('[data-key="reset"]').addEventListener('click', () => {
             light.value = 100;
