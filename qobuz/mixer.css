@@ -1,3 +1,11 @@
+@font-face {
+    font-family: "ASM Helvetica Neue Bold Italic";
+    src: url("../fonts/HelveticaNeueBoldItalic.ttf") format("truetype");
+    font-style: italic;
+    font-weight: 700;
+    font-display: swap;
+}
+
 .asm-mixers {
     display: grid;
     gap: 28px;
@@ -27,6 +35,31 @@
 .asm-mixer .art {
     position: absolute;
     inset: 0;
+    pointer-events: none;
+    user-select: none;
+}
+
+/* Le texte provient de data-playlist-name dans qobuz/index.html. */
+.asm-mixer .playlist-title {
+    position: absolute;
+    z-index: 2;
+    /* Repère supérieur droit du boîtier, à droite des connectiques. */
+    top: 12.9%;
+    right: 6.6%;
+    width: 25.8%;
+    max-width: none;
+    overflow: hidden;
+    /* Même gris argent que les tracés du logo ASM Records dans mixer.svg. */
+    color: #b0b0b2;
+    font-family: "ASM Helvetica Neue Bold Italic", "Helvetica Neue", Arial, sans-serif;
+    font-size: clamp(11px, 2.7cqw, 18px);
+    font-style: italic;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: .03em;
+    text-align: center;
+    text-overflow: ellipsis;
+    white-space: nowrap;
     pointer-events: none;
     user-select: none;
 }
@@ -106,15 +139,17 @@
 }
 
 .asm-mixer [data-key] {
-    top: 82.4%;
-    width: 15%;
-    height: 11%;
-    border-radius: 8px;
+    /* Rectangle exact de la pastille visible : 48 × 29 px dans le SVG. */
+    top: 84.27%;
+    width: 7.384615%;
+    height: 4.655%;
+    border-radius: 999px;
+    clip-path: inset(0 round 999px);
 }
 
-.asm-mixer [data-key="power"] { left: 6.27%; }
-.asm-mixer [data-key="reset"] { left: 22.73%; }
-.asm-mixer [data-key="open"] { left: 39.19%; }
+.asm-mixer [data-key="power"] { left: 10.076923%; }
+.asm-mixer [data-key="reset"] { left: 26.538462%; }
+.asm-mixer [data-key="open"] { left: 43%; }
 
 .asm-mixer .console :is(button, a):focus-visible {
     outline: 2px solid #fff;

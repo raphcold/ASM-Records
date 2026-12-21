@@ -49,6 +49,7 @@
     width: calc(100% * 500 / 560);
     height: calc(100% * 305 / 462);
     overflow: hidden;
+    background: #000;
     transition: opacity .28s, visibility 0s linear 0s;
 }
 
@@ -121,9 +122,10 @@
 }
 
 .d700-player.is-off .playlist-slot {
+    /* Révèle immédiatement l'écran noir du boîtier, sans flash blanc. */
     visibility: hidden;
     opacity: 0;
-    transition-delay: 0s, .28s;
+    transition: none;
 }
 
 .d700-player.is-off .disc-screen,

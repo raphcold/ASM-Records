@@ -15,16 +15,9 @@
 
         const svg = document.importNode(xml.documentElement, true);
         const playlistName = root.dataset.playlistName;
-        const modelLabel = svg.querySelector('#text231');
+        const titleLabel = root.querySelector('.playlist-title');
 
-        if (modelLabel && playlistName) {
-            modelLabel.textContent = playlistName;
-            modelLabel.setAttribute('aria-label', playlistName);
-            modelLabel.setAttribute('font-family', "'Helvetica Neue Italic', 'Helvetica Neue', Arial, Helvetica, 'Liberation Sans', sans-serif");
-            modelLabel.setAttribute('font-style', 'italic');
-            modelLabel.setAttribute('font-weight', '400');
-            modelLabel.setAttribute('font-size', playlistName.length > 14 ? '15px' : '17px');
-        }
+        if (titleLabel && playlistName) titleLabel.textContent = playlistName;
 
         const warmthLabel = svg.querySelector('#tspan9');
         if (warmthLabel) warmthLabel.textContent = 'BLUE LIGHT';

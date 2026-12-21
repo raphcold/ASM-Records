@@ -17,9 +17,11 @@ for (const root of playlists.querySelectorAll(".asm-d700")) {
     const button = root.querySelector(".eject");
     const slot = root.querySelector(".playlist-slot");
     const frame = root.querySelector("iframe");
+    const embedUrl = frame.getAttribute("src");
     const title = root.querySelector(".playlist-name");
     const discNumber = root.querySelector(".playlist-number");
     const playlistName = root.dataset.playlistName;
+    let unloadTimer = null;
 
     if (playlistName) {
         title.textContent = playlistName;
@@ -57,6 +59,19 @@ for (const root of playlists.querySelectorAll(".asm-d700")) {
 
     button.addEventListener("click", () => {
         const off = player.classList.toggle("is-off");
-        button.setAttribute("aria-pressed", String(off));
+        button.setAttribute("aria-pressed", String(!off));
+
+        if (off) {
+            // Le noir du boîtier apparaît d'abord ; l'iframe est déchargée
+            // ensuite pour empêcher son fond blanc de traverser l'animation.
+            unloadTimer = window.setTimeout(() => {
+                if (player.classList.contains("is-off")) frame.src = "about:blank";
+            }, 100);
+        } else {
+            window.clearTimeout(unloadTimer);
+            // Réattribution volontaire de l'URL : le lecteur TIDAL repart
+            // de zéro à chaque réouverture, comme POWER sur Qobuz.
+            frame.src = embedUrl;
+        }
     });
 }
