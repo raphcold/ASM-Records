@@ -1,0 +1,151 @@
+.asm-mixers {
+    display: grid;
+    gap: 28px;
+    width: min(650px, calc(100% - 24px));
+    margin: 0 auto;
+}
+
+.asm-mixer {
+    min-width: 0;
+}
+
+.asm-mixer .console {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+    aspect-ratio: 650 / 623;
+    container-type: inline-size;
+}
+
+.asm-mixer .art,
+.asm-mixer .art > svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.asm-mixer .art {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    user-select: none;
+}
+
+.asm-mixer .player {
+    position: absolute;
+    top: 27.126806%;
+    left: 18.153846%;
+    width: 76.923077%;
+    height: 46.548957%;
+    overflow: hidden;
+}
+
+.asm-mixer .player iframe {
+    display: block;
+    /* Le widget Qobuz ne devient fiable qu'à ses dimensions de référence. */
+    width: 500px;
+    height: 290px;
+    max-width: none;
+    border: 0;
+    transform-origin: 0 0;
+    will-change: transform;
+}
+
+.asm-mixer .console :is(input, button, a) {
+    position: absolute;
+    margin: 0;
+    padding: 0;
+    cursor: pointer;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+    background: none;
+    border: 0;
+}
+
+.asm-mixer .console input {
+    appearance: none;
+    opacity: 0;
+    cursor: grab;
+    touch-action: none;
+}
+
+.asm-mixer .console input:active {
+    cursor: grabbing;
+}
+
+.asm-mixer .slider {
+    top: 30.016%;
+    left: 4%;
+    width: 12%;
+    height: 43.34%;
+    direction: rtl;
+    writing-mode: vertical-lr;
+}
+
+.asm-mixer .tone,
+.asm-mixer .contrast {
+    top: 78.652%;
+    width: 9.846154%;
+    height: 10.273%;
+    border-radius: 50%;
+    clip-path: circle(50%);
+    cursor: grab;
+}
+
+.asm-mixer .tone { left: 63.076923%; }
+.asm-mixer .contrast { left: 80.461538%; }
+
+.asm-mixer .tone.is-turning,
+.asm-mixer .contrast.is-turning {
+    cursor: grabbing;
+}
+
+.asm-mixer :is(.tone, .contrast):focus,
+.asm-mixer :is(.tone, .contrast):focus-visible {
+    outline: none;
+}
+
+.asm-mixer [data-key] {
+    top: 82.4%;
+    width: 15%;
+    height: 11%;
+    border-radius: 8px;
+}
+
+.asm-mixer [data-key="power"] { left: 6.27%; }
+.asm-mixer [data-key="reset"] { left: 22.73%; }
+.asm-mixer [data-key="open"] { left: 39.19%; }
+
+.asm-mixer .console :is(button, a):focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 1px;
+}
+
+.asm-mixer .slider:focus,
+.asm-mixer .slider:focus-visible { outline: none; }
+
+.asm-mixer .console [id$="-cap"] {
+    transition: transform 178ms cubic-bezier(.22, 1.42, .34, 1), filter .13s;
+}
+
+.asm-mixer .console.off #power-cap { transform: translateY(-5.5px); }
+
+.asm-mixer .console [id$="-cap"].pressed,
+.asm-mixer .console.off #power-cap.pressed {
+    filter: brightness(.86);
+    transform: translateY(-.35px);
+    transition-duration: 65ms;
+}
+
+.asm-mixer .console.off .player { visibility: hidden; }
+
+@media (max-width: 520px) {
+    .asm-mixers {
+        gap: 20px;
+        width: min(650px, calc(100% - 12px));
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .asm-mixer .console [id$="-cap"] { transition: none; }
+}
