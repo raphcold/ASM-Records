@@ -11,7 +11,7 @@
     font-style: italic;
     font-weight: 700;
     font-display: swap;
-    src: url("d700/fonts/HelveticaNeueBoldItalic.ttf") format("truetype");
+    src: url("../fonts/HelveticaNeueBoldItalic.ttf") format("truetype");
 }
 
 .asm-d700-playlists {
