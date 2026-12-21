@@ -31,7 +31,7 @@ for (const root of playlists.querySelectorAll(".asm-d700")) {
 
     function fitTitle() {
         // Mesures dans les coordonnées du SVG, indépendantes de la largeur de la page.
-        const maxSize = 24 / .69;
+        const maxSize = 20 / .69;
         title.style.fontSize = `${maxSize}px`;
         const textWidth = title.getComputedTextLength();
         const size = maxSize * Math.min(1, 138 / Math.max(1, textWidth));
