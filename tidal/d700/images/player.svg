@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="560" height="462" font-family="Arial, Liberation Sans, sans-serif" font-weight="bold" version="1.1" viewBox="0 0 560 462" xmlns="http://www.w3.org/2000/svg">
+ <title>ASM Records • D-700</title>
+ <defs>
+  <linearGradient id="top">
+   <stop stop-color="#393634" offset="0"/>
+   <stop stop-color="#756f67" offset=".25"/>
+   <stop stop-color="#484443" offset=".5"/>
+   <stop stop-color="#302e2c" offset=".75"/>
+   <stop stop-color="#58544f" offset="1"/>
+  </linearGradient>
+  <linearGradient id="frame">
+   <stop stop-color="#131316" offset="0"/>
+   <stop stop-color="#323035" offset=".2"/>
+   <stop stop-color="#222126" offset=".4"/>
+   <stop stop-color="#151517" offset=".6"/>
+   <stop stop-color="#29282c" offset=".8"/>
+   <stop stop-color="#0a090c" offset="1"/>
+  </linearGradient>
+  <linearGradient id="bevel" x2="0" y2="1">
+   <stop stop-color="#777477" offset="0"/>
+   <stop stop-color="#353538" offset=".25"/>
+   <stop stop-color="#121214" offset=".5"/>
+   <stop stop-color="#07070a" offset=".75"/>
+   <stop stop-color="#535054" offset="1"/>
+  </linearGradient>
+  <linearGradient id="glass">
+   <stop stop-color="#333133" offset="0"/>
+   <stop stop-color="#575356" offset=".25"/>
+   <stop stop-color="#474547" offset=".5"/>
+   <stop stop-color="#373537" offset=".75"/>
+   <stop stop-color="#454244" offset="1"/>
+  </linearGradient>
+  <linearGradient id="lcd" x2="0" y2="1">
+   <stop stop-color="#627034" offset="0"/>
+   <stop stop-color="#97a963" offset=".2"/>
+   <stop stop-color="#afba81" offset=".4"/>
+   <stop stop-color="#b1bb8a" offset=".6"/>
+   <stop stop-color="#a8ae80" offset=".8"/>
+   <stop stop-color="#909569" offset="1"/>
+  </linearGradient>
+ </defs>
+ <rect x="6" y="5" width="548" height="452" rx="6" fill="#09080a" stroke="#474549"/>
+ <rect x="7" y="4" width="546" height="36" rx="5" fill="url(#top)" stroke="#9b9589"/>
+ <rect x="7" y="11" width="546" height="32" rx="1" fill="#111013" stroke="#070708"/>
+ <rect x="8" y="12" width="544" height="1" rx="0" fill="#383636"/>
+ <text x="335" y="33" fill="#b3b0ae" font-size="9px" letter-spacing=".65"><tspan font-family="'Helvetica Neue'" font-weight="bold">DIGITAL PLAYLIST PLAYER</tspan></text>
+ <text x="483" y="33" fill="#cecac4" font-size="14px" font-style="italic" letter-spacing=".5"><tspan font-family="'Helvetica Neue'" font-style="italic" font-weight="bold">D-700</tspan></text>
+ <rect x="7" y="42" width="546" height="331" rx="1" fill="url(#frame)" stroke="#050506"/>
+ <rect x="19" y="45" width="522" height="324" rx="3" fill="url(#bevel)" stroke="#100f11"/>
+ <rect x="23" y="48" width="514" height="317" rx="2" stroke="#454246"/>
+ <rect x="7" y="373" width="546" height="80" rx="2" fill="#111012" stroke="#040405"/>
+ <rect x="12" y="377" width="536" height="72" rx="1" fill="url(#glass)" stroke="#5b5757"/>
+ <g id="eject" class="key">
+  <rect x="22" y="386" width="48" height="44" rx="2" fill="#070608" stroke="#767478"/>
+  <text x="19" y="441" fill="#dfdde4" font-size="7.4px" letter-spacing=".45"><tspan font-family="'Helvetica Neue'" font-weight="bold">OPEN/CLOSE</tspan></text>
+ </g>
+ <rect x="88" y="386" width="163" height="42" rx="0" fill="none" stroke="#d5d1d6" stroke-width="1.6"/>
+ <text x="96" y="395" fill="#dfdde4" font-size="7px" letter-spacing=".45"><tspan font-family="'Helvetica Neue'" font-weight="bold">C O M P A C T</tspan></text>
+ <text x="94" y="416" fill="none" font-size="22" letter-spacing="-.9" stroke="#ede9ef">disc</text>
+ <text x="96" y="424" fill="#dfdde4" font-size="6.2px" letter-spacing=".45"><tspan font-family="'Helvetica Neue'" font-weight="bold">DIGITAL AUDIO</tspan></text>
+ <text x="156" y="416" fill="#dfdde4" font-size="10px" letter-spacing=".45"><tspan font-family="'Helvetica Neue'" font-weight="bold">MUSIC SENSOR</tspan></text>
+ <rect x="87" y="432" width="165" height="11" rx="0" fill="#858183"/>
+ <text x="100" y="441" fill="#dfdde4" font-size="8.1px" letter-spacing=".45"><tspan font-family="'Helvetica Neue'" font-weight="bold">LINEAR SKATE DISC LOADING</tspan></text>
+ <rect x="257" y="385" width="279" height="44" rx="1" fill="#252328"/>
+ <rect x="258" y="386" width="277" height="42" rx="0" fill="url(#lcd)"/>
+ <text x="268" y="414" fill="#192110" font-size="11px" font-style="italic" letter-spacing=".2"><tspan font-family="'Helvetica Neue'" font-style="italic" font-weight="bold">ASM</tspan></text>
+ <rect x="258" y="432" width="277" height="11" rx="0" fill="#cbc3b8"/>
+ <rect x="307" y="436" width="4" height="4" rx="0" fill="#201e20"/>
+ <text x="315" y="441" fill="#272425" font-size="8.5px" letter-spacing=".45"><tspan font-family="'Helvetica Neue'" font-weight="bold">DISC</tspan></text>
+ <rect x="350" y="436" width="4" height="4" rx="0" fill="#201e20"/>
+ <text x="358" y="441" fill="#272425" font-size="8.5px" letter-spacing=".45"><tspan font-family="'Helvetica Neue'" font-weight="bold">SET</tspan></text>
+ <rect x="415" y="436" width="4" height="4" fill="#201e20"/>
+ <text x="423" y="441" fill="#272425" font-size="8.5px" letter-spacing=".45"><tspan font-family="'Helvetica Neue'" font-weight="bold">PLAYLIST NAME</tspan></text>
+</svg>
