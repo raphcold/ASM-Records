@@ -115,6 +115,7 @@
         function update(immediate = false) {
             const y = 187 + 210 * (120 - Number(light.value)) / 80;
             find('#fader-handle').setAttribute('transform', `translate(48 ${y})`);
+            light.style.top = `${y / 623 * 100}%`;
 
             for (const dial of dials) {
                 drawDial(dial, immediate);
@@ -139,20 +140,17 @@
         light.addEventListener('pointerdown', event => {
             if (!event.isPrimary || event.button !== 0) return;
 
+            const box = root.getBoundingClientRect();
+            const y = (event.clientY - box.top) * 623 / box.height;
+            const handleTop = 187 + 210 * (120 - Number(light.value)) / 80;
+
+            // Ne déclenche le réglage que depuis le rectangle du sélecteur.
+            if (y < handleTop || y > handleTop + 60) return;
+
             event.preventDefault();
             light.focus({ preventScroll: true });
             light.setPointerCapture(event.pointerId);
             faderDrag = { y: event.clientY, value: Number(light.value), id: event.pointerId };
-
-            const box = root.getBoundingClientRect();
-            const y = (event.clientY - box.top) * 623 / box.height;
-            const center = 217 + 210 * (120 - faderDrag.value) / 80;
-
-            if (Math.abs(y - center) > 30) {
-                light.value = 120 - (y - 217) * 80 / 210;
-                faderDrag.value = Number(light.value);
-                update();
-            }
         });
 
         light.addEventListener('pointermove', event => {
@@ -228,6 +226,14 @@
             control.addEventListener('lostpointercapture', endDialDrag);
             control.addEventListener('pointercancel', endDialDrag);
         }
+
+        const touchOnly = window.matchMedia('(hover: none) and (pointer: coarse)');
+        const setDialAvailability = () => {
+            color.disabled = touchOnly.matches;
+            contrast.disabled = touchOnly.matches;
+        };
+        touchOnly.addEventListener('change', setDialAvailability);
+        setDialAvailability();
 
         find('[data-key="reset"]').addEventListener('click', () => {
             light.value = 100;

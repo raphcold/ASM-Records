@@ -74,10 +74,10 @@
 }
 
 .asm-mixer .slider {
-    top: 30.016%;
-    left: 4%;
-    width: 12%;
-    height: 43.34%;
+    /* Cette zone suit uniquement le rectangle du curseur de luminosité. */
+    left: 7.461538%;
+    width: 5.076923%;
+    height: 9.630819%;
     direction: rtl;
     writing-mode: vertical-lr;
 }
@@ -123,6 +123,15 @@
 
 .asm-mixer .slider:focus,
 .asm-mixer .slider:focus-visible { outline: none; }
+
+/* Les deux molettes circulaires restent décoratives sur écran tactile. */
+@media (hover: none) and (pointer: coarse) {
+    .asm-mixer .tone,
+    .asm-mixer .contrast {
+        pointer-events: none;
+        cursor: default;
+    }
+}
 
 .asm-mixer .console [id$="-cap"] {
     transition: transform 178ms cubic-bezier(.22, 1.42, .34, 1), filter .13s;
