@@ -46,6 +46,7 @@ for (const root of playlists.querySelectorAll(".asm-d700")) {
     const title = root.querySelector(".playlist-name");
     const discNumber = root.querySelector(".playlist-number");
     const playlistName = root.dataset.playlistName;
+    const maxTitleSize = 20 / .69;
     let unloadTimer = null;
 
     if (playlistName) {
@@ -56,10 +57,11 @@ for (const root of playlists.querySelectorAll(".asm-d700")) {
 
     function fitTitle() {
         // Mesures dans les coordonnées du SVG, indépendantes de la largeur de la page.
-        const maxSize = 20 / .69;
-        title.style.fontSize = `${maxSize}px`;
-        const textWidth = title.getComputedTextLength();
-        const size = maxSize * Math.min(1, 138 / Math.max(1, textWidth));
+        title.style.fontSize = `${maxTitleSize}px`;
+        // WebKit ignore letter-spacing dans getComputedTextLength().
+        // getBBox() correspond à la largeur effectivement dessinée.
+        const textWidth = title.getBBox().width;
+        const size = maxTitleSize * Math.min(1, 138 / Math.max(1, textWidth));
 
         title.style.fontSize = `${size}px`;
         title.setAttribute("y", String(21 + size * .345));
@@ -69,13 +71,23 @@ for (const root of playlists.querySelectorAll(".asm-d700")) {
         discNumber.setAttribute("y", String(21 + size * .345));
     }
 
+    function fitTitleAfterTechnologyLoads() {
+        if (!document.fonts) return;
+
+        document.fonts
+            .load(`italic 400 ${maxTitleSize}px "Technology"`, title.textContent)
+            .then(() => document.fonts.ready)
+            .then(() => requestAnimationFrame(() => requestAnimationFrame(fitTitle)))
+            .catch(fitTitle);
+    }
+
     function resizeEmbed() {
         const scale = slot.clientWidth / 500;
         frame.style.transform = `scale(${scale})`;
     }
 
     fitTitle();
-    document.fonts?.ready.then(fitTitle);
+    fitTitleAfterTechnologyLoads();
     window.addEventListener("pageshow", fitTitle);
 
     const resizeObserver = new ResizeObserver(resizeEmbed);
