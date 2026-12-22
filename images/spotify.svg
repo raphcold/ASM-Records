@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="512"
+   height="512"
+   viewBox="0 0 512 512"
+   version="1.1"
+   id="svg1"
+   xml:space="preserve"
+   sodipodi:docname="spotify.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:zoom="1.515625"
+     inkscape:cx="256"
+     inkscape:cy="255.6701"
+     inkscape:window-width="1935"
+     inkscape:window-height="1186"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg1" /><defs
+     id="defs1"><style
+       id="style1">.cls-1{fill:#fff;}</style></defs><style
+     id="white-logo">.cls-1{fill:#ffffff !important;}</style><path
+     fill="#1ed760"
+     fill-rule="evenodd"
+     clip-rule="evenodd"
+     d="M 256,9.3711385 A 246.62887,246.62887 0 1 1 256,502.62886 246.62887,246.62887 0 1 1 256,9.3711385 Z M 369.46982,365.74984 a 15.373199,15.373199 0 0 1 -21.16898,5.07645 c -57.99888,-35.4529 -131.0216,-43.46834 -217.0334,-23.88191 a 15.418612,15.418612 0 0 1 -6.84394,-30.06814 c 94.13,-21.45674 174.69544,-12.33147 239.68216,27.33467 a 15.414304,15.414304 0 0 1 5.34361,21.14842 z m 30.25314,-67.26803 a 19.237051,19.237051 0 0 1 -26.45095,6.33014 C 306.88775,264.11819 205.66714,252.40331 127.25973,276.22356 a 19.241803,19.241803 0 0 1 -11.15995,-36.82991 c 89.56736,-27.19083 200.89975,-14.03729 277.31357,32.80164 a 19.237051,19.237051 0 0 1 6.30961,26.28652 z m 2.5896,-70.10425 C 323.16527,181.39475 192.65748,177.07876 115.62706,200.5085 A 23.087415,23.087415 0 1 1 102.2269,156.32085 c 88.25203,-26.71815 235.22227,-21.53894 328.0986,33.4593 a 23.845785,23.845785 0 0 1 -28.01294,38.59741 z"
+     id="path1"
+     style="stroke-width:20.5524" /></svg>
