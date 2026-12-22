@@ -2,6 +2,31 @@
 
 const playlists = document.querySelector(".asm-d700-playlists");
 
+async function injectD700Artwork() {
+    const targets = playlists.querySelectorAll(".d700-art");
+    if (!targets.length) return;
+
+    const response = await fetch("d700/images/player.svg?v=asm-helvetica-20261222");
+    if (!response.ok) throw new Error("player.svg indisponible");
+
+    const documentSvg = new DOMParser().parseFromString(
+        await response.text(),
+        "image/svg+xml"
+    );
+
+    if (documentSvg.documentElement.localName !== "svg") {
+        throw new Error("player.svg invalide");
+    }
+
+    for (const target of targets) {
+        target.replaceChildren(document.importNode(documentSvg.documentElement, true));
+    }
+}
+
+injectD700Artwork().catch(error => {
+    console.error("Impossible de charger le décor D-700.", error);
+});
+
 function updateDiscNumbers() {
     for (const [index, root] of [...playlists.querySelectorAll(".asm-d700")].entries()) {
         root.querySelector(".playlist-number").textContent = String(index + 1).padStart(2, "0");

@@ -1,7 +1,7 @@
 (() => {
     async function initialiseMixer(root) {
         const art = root.querySelector('.art');
-        const response = await fetch('mixer.svg');
+        const response = await fetch('mixer.svg?v=asm-helvetica-20261222');
 
         if (!response.ok) {
             throw new Error('mixer.svg indisponible');

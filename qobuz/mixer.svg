@@ -44,28 +44,21 @@
   <linearGradient id="steel6" y1=".22" y2=".74">
    <stop stop-color="#131210" offset="0"/>
    <stop stop-color="#faf9f4" offset=".05"/>
-   <stop stop-color="#696763" offset=".11"/>
    <stop stop-color="#171615" offset=".16"/>
    <stop stop-color="#fffef8" offset=".24"/>
-   <stop stop-color="#edece7" offset=".29"/>
-   <stop stop-color="#31302e" offset=".37"/>
    <stop stop-color="#161513" offset=".48"/>
-   <stop stop-color="#8e8984" offset=".57"/>
    <stop stop-color="#fffefa" offset=".65"/>
    <stop stop-color="#262523" offset=".73"/>
-   <stop stop-color="#c2bfbb" offset=".83"/>
    <stop stop-color="#fffefa" offset=".91"/>
    <stop stop-color="#23211f" offset="1"/>
   </linearGradient>
   <linearGradient id="rim6" x1=".4" x2=".6" y2="1">
    <stop stop-color="#fff" offset="0"/>
-   <stop stop-color="#7a7874" offset=".06"/>
    <stop stop-color="#fcfbf7" offset=".14"/>
    <stop stop-color="#191714" offset=".26"/>
    <stop stop-color="#5a5751" offset=".47"/>
    <stop stop-color="#fdfbf4" offset=".63"/>
    <stop stop-color="#0d0b09" offset=".77"/>
-   <stop stop-color="#514f4b" offset=".88"/>
    <stop stop-color="#fffefa" offset=".96"/>
    <stop stop-color="#161411" offset="1"/>
   </linearGradient>
@@ -78,19 +71,15 @@
   <radialGradient id="white6">
    <stop stop-color="#272525" offset="0"/>
    <stop stop-color="#918b84" offset=".49"/>
-   <stop stop-color="#e3e1da" offset=".56"/>
    <stop stop-color="#fffefa" offset=".66"/>
    <stop stop-color="#f8f6f1" offset=".85"/>
-   <stop stop-color="#d2cfc9" offset=".96"/>
    <stop stop-color="#807e7b" offset="1"/>
   </radialGradient>
   <radialGradient id="red6">
    <stop stop-color="#400000" offset="0"/>
-   <stop stop-color="#690204" offset=".49"/>
    <stop stop-color="#c30c0d" offset=".56"/>
    <stop stop-color="#ff3926" offset=".66"/>
    <stop stop-color="#ff5946" offset=".85"/>
-   <stop stop-color="#df140e" offset=".96"/>
    <stop stop-color="#811b17" offset="1"/>
   </radialGradient>
   <g id="rca6red">
@@ -191,29 +180,22 @@
   <linearGradient id="bodyEdge" x2="0" y2="1">
    <stop stop-color="#151518" offset="0"/>
    <stop stop-color="#757679" offset=".012"/>
-   <stop stop-color="#48494b" offset=".031"/>
    <stop stop-color="#444548" stop-opacity="0" offset=".071"/>
    <stop stop-opacity="0" offset=".935"/>
    <stop stop-color="#060607" stop-opacity=".267" offset=".96"/>
-   <stop stop-color="#3d3e40" offset=".976"/>
-   <stop stop-color="#1b1c1e" offset=".991"/>
    <stop stop-color="#08080a" offset="1"/>
   </linearGradient>
   <linearGradient id="rail">
    <stop stop-color="#101113" offset="0"/>
-   <stop stop-color="#27282b" offset=".09"/>
    <stop stop-color="#4c4d51" offset=".24"/>
    <stop stop-color="#393a3e" offset=".41"/>
    <stop stop-color="#28292c" offset=".72"/>
-   <stop stop-color="#151619" offset=".84"/>
-   <stop stop-color="#343538" offset=".91"/>
    <stop stop-color="#090a0d" offset="1"/>
   </linearGradient>
   <linearGradient id="railV" x2="0" y2="1">
    <stop stop-color="#08090a" offset="0"/>
    <stop stop-color="#97979b" stop-opacity=".333" offset=".05"/>
    <stop stop-color="#fff" stop-opacity="0" offset=".1"/>
-   <stop stop-color="#020304" stop-opacity=".133" offset=".74"/>
    <stop stop-opacity=".4" offset=".95"/>
    <stop stop-color="#090a0a" offset="1"/>
   </linearGradient>
@@ -229,11 +211,6 @@
    <stop stop-color="#141416" offset=".57"/>
    <stop stop-color="#47474a" offset=".8"/>
    <stop stop-color="#252527" offset="1"/>
-  </linearGradient>
-  <linearGradient id="well" x1=".15" x2=".8" y2="1">
-   <stop stop-color="#030304" offset="0"/>
-   <stop stop-color="#121213" offset=".5"/>
-   <stop stop-color="#2a2a2c" offset="1"/>
   </linearGradient>
   <linearGradient id="glass" x2=".6" y2="1">
    <stop stop-color="#131416" offset="0"/>
@@ -263,9 +240,7 @@
   </linearGradient>
   <linearGradient id="edge">
    <stop stop-color="#060607" offset="0"/>
-   <stop stop-color="#fff" stop-opacity=".16" offset=".06"/>
    <stop stop-opacity="0" offset=".14"/>
-   <stop stop-opacity="0" offset=".84"/>
    <stop stop-opacity=".55" offset=".95"/>
    <stop stop-color="#858589" offset="1"/>
   </linearGradient>
@@ -287,9 +262,7 @@
   </linearGradient>
   <linearGradient id="redSide">
    <stop stop-color="#631915" offset="0"/>
-   <stop stop-color="#a52922" offset=".2"/>
    <stop stop-color="#bf3d32" offset=".4"/>
-   <stop stop-color="#902219" offset=".6"/>
    <stop stop-color="#c34438" offset=".8"/>
    <stop stop-color="#561612" offset="1"/>
   </linearGradient>
@@ -301,9 +274,7 @@
   </linearGradient>
   <linearGradient id="blackSide">
    <stop stop-color="#09090a" offset="0"/>
-   <stop stop-color="#353538" offset=".2"/>
    <stop stop-color="#101013" offset=".4"/>
-   <stop stop-color="#080809" offset=".6"/>
    <stop stop-color="#232326" offset=".8"/>
    <stop stop-color="#080809" offset="1"/>
   </linearGradient>
@@ -367,13 +338,13 @@
   <g id="logo" transform="matrix(.6471 0 0 .6471 63.426 65.944)">
    <g transform="translate(-1631.4 -2581.4)" fill="#b0b0b2">
     <path id="ASM" class="logo-element logo-asm" transform="matrix(3.5697 0 0 3.5697 1442.3 1101)" d="m70.862 426.84h1.352v-0.19933l-8.9353-11.934h-1.1093l-8.9353 11.934v0.19933h1.3347l8.138-10.877zm14.263-12.133h-10.92c-2.4267 0-3.224 0.79733-3.224 3.224v0.11267c0 2.4267 0.79733 3.224 3.224 3.224h8.2247c1.8287 0 2.1753 0.34667 2.1753 2.1753v0.0867c0 1.8287-0.34667 2.1753-2.1753 2.1753h-11.596v1.1353h11.761c2.4267 0 3.224-0.79733 3.224-3.224v-0.26c0-2.418-0.79733-3.224-3.224-3.224h-8.2246c-1.82 0-2.1753-0.34667-2.1753-2.1493 0-1.794 0.35533-2.1407 2.1753-2.1407h10.755zm19.549 0h-1.2913l-8.3113 6.3873-8.32-6.3873h-1.638v0.19933l9.7153 7.4533h0.45066l8.1813-6.318v10.799h1.2133z" fill="#b0b0b2" style="white-space:pre" aria-label="ASM"/>
-    <path id="RECORDS" class="logo-element logo-records" transform="matrix(1.2619 0 0 1.244 1571.7 2119.2)" d="m54.155 420.3v4.8872q0 0.59187 0.65951 0.59187h1.3359v0.6426h-5.8172v-0.6426h1.2345q0.7948 0 0.7948-0.59187v-9.9941q0-0.35512-0.18602-0.49041-0.1691-0.13528-0.60878-0.13528h-1.2345v-0.6426h6.4598q1.8602 0 2.9086 0.82862 1.0485 0.82861 1.0485 2.2491 0 1.1499-0.77788 1.9278-0.55805 0.55805-1.3867 0.8117-0.59187 0.18602-1.8602 0.3213 1.1668 0.3213 1.6741 0.67643 0.76097 0.52422 0.99772 1.4712 0.7948 3.213 1.3867 3.213 0.3213 0 0.52423-0.47349 0.21984-0.4735 0.21984-1.2852h0.57496q0 2.8917-2.1307 2.8917-0.91317 0-1.4712-0.65951-0.54114-0.65951-0.54114-1.8771 0-1.9447-0.54114-2.7733-0.62569-0.94699-2.2491-0.94699zm0-5.1239v4.4813h1.4881q1.6572 0 2.4013-0.59187 0.76097-0.60878 0.76097-1.9616 0-1.6403-0.87935-2.1646-0.62569-0.37203-2.3167-0.37203-0.76097 0-0.87935 0.0169-0.57496 0.0845-0.57496 0.59187zm18.248-0.60878v-0.6426h9.8927l0.25366 4.2107h-0.57496q-0.33821-1.8771-1.0315-2.7226-0.69333-0.84553-1.9447-0.84553h-2.452q-0.60878 0-0.60878 0.62569v4.4475h1.0823q0.93008 0 1.4543-0.62569 0.52423-0.62569 0.52423-1.8771h0.59187v5.8003h-0.59187q0-2.6719-2.0631-2.6719h-0.99772v4.9548q0 0.55805 0.7948 0.55805h1.9447q3.1623 0 3.6189-4.0078h0.60878l-0.20293 4.6504h-10.299v-0.6426h0.84553q0.91317 0 0.91317-0.67643v-9.9096q0-0.62569-0.74406-0.62569zm30.846 7.5252h0.60878q-0.25365 2.1815-1.505 3.399-1.2514 1.2006-3.213 1.2006-2.452 0-4.1093-1.7587-1.6403-1.7756-1.6403-4.4813 0-2.8748 1.6234-4.8364 1.6403-1.9785 4.0078-1.9785 0.84553 0 1.5896 0.30439 0.74406 0.30439 1.5896 0.94699l0.59187-1.2176h0.54114l0.20292 5.0393h-0.55804q-1.1499-4.4136-3.8894-4.4136-3.5681 0-3.5681 6.1385 0 2.7226 0.98081 4.1431 0.99772 1.4036 2.8241 1.4036 3.3314 0 3.9232-3.8894zm16.692-8.4553q2.5197 0 4.2107 1.8432 1.691 1.8432 1.691 4.7011 0 2.841-1.691 4.6842-1.6911 1.8432-4.1262 1.8432-2.4351 0-4.1093-1.8602-1.6742-1.8602-1.6742-4.718 0-2.7902 1.6742-4.6335 1.691-1.8602 4.0247-1.8602zm0.13529 0.65951q-1.0146 0-1.8263 0.54114-0.7948 0.54114-1.2683 1.5558-0.30439 0.62569-0.45658 1.5896-0.1522 0.9639-0.1522 2.1307 0 5.9356 3.6527 5.9356 1.7756 0 2.7226-1.4712 0.9639-1.4712 0.9639-4.3291 0-5.9525-3.6358-5.9525zm19.939 6.0032v4.8872q0 0.59187 0.65951 0.59187h1.3359v0.6426h-5.8172v-0.6426h1.2345q0.79479 0 0.79479-0.59187v-9.9941q0-0.35512-0.18602-0.49041-0.1691-0.13528-0.60877-0.13528h-1.2345v-0.6426h6.4598q1.8602 0 2.9086 0.82862 1.0485 0.82861 1.0485 2.2491 0 1.1499-0.77789 1.9278-0.55805 0.55805-1.3867 0.8117-0.59187 0.18602-1.8602 0.3213 1.1668 0.3213 1.6741 0.67643 0.76098 0.52422 0.99772 1.4712 0.7948 3.213 1.3867 3.213 0.3213 0 0.52422-0.47349 0.21984-0.4735 0.21984-1.2852h0.57496q0 2.8917-2.1307 2.8917-0.91317 0-1.4712-0.65951-0.54114-0.65951-0.54114-1.8771 0-1.9447-0.54114-2.7733-0.62569-0.94699-2.2491-0.94699zm0-5.1239v4.4813h1.4881q1.6572 0 2.4013-0.59187 0.76097-0.60878 0.76097-1.9616 0-1.6403-0.87934-2.1646-0.62569-0.37203-2.3168-0.37203-0.76097 0-0.87934 0.0169-0.57496 0.0845-0.57496 0.59187zm18.197-0.60878v-0.6426h6.4598q1.1499 0 1.9447 0.27057 0.79479 0.25366 1.6065 1.0146 1.894 1.7925 1.894 4.9379 0 2.6719-1.2683 4.2953-1.2514 1.6234-3.5174 1.9109-0.25366 0.0338-0.67642 0.0507-0.40586 0.0169-0.65951 0.0169h-5.7834v-0.6426h1.1837q0.81171 0 0.81171-0.59187v-10.062q0-0.55805-0.71025-0.55805zm5.9694 0h-1.4205q-0.76098 0-0.76098 0.60878v9.9941q0 0.60878 0.93008 0.60878h1.0654q2.1476 0 3.1115-1.3021 0.9639-1.319 0.9639-4.1262 0-2.9762-0.94699-4.3798-0.94699-1.4036-2.9424-1.4036zm16.388 7.1532h0.60878q0.33821 1.9616 1.5558 3.1454 1.2176 1.1837 2.8241 1.1837 1.2345 0 2.0293-0.72715 0.7948-0.74406 0.7948-1.7925 0-0.82861-0.57496-1.3867-0.57496-0.57496-1.6234-0.81171-2.1138-0.47349-2.9932-0.79479-1.3021-0.4735-1.8263-1.1161-0.60878-0.74406-0.60878-2.0462 0-1.6065 1.0485-2.6719 1.0484-1.0654 2.655-1.0654 0.87935 0 1.5727 0.30439 0.71024 0.30439 1.4205 0.91317l0.77788-1.0992h0.60878l0.0507 4.5828h-0.55805q-0.99772-4.0416-3.8894-4.0416-1.133 0-1.8602 0.67642-0.71024 0.65951-0.71024 1.6065 0 0.9639 0.65951 1.522 0.50732 0.43968 2.5873 0.91317 2.0969 0.4735 2.9763 1.0146 1.4881 0.91317 1.4881 2.7057 0 1.691-1.133 2.8072-1.133 1.1161-2.9594 1.1161-1.9109 0-3.3652-1.2514l-0.94699 1.1668h-0.60878z" fill="#b0b0b2" stroke-width="1.0001" style="white-space:pre" aria-label="RECORDS"/>
+    <path id="RECORDS" class="logo-element logo-records" transform="matrix(1.2619 0 0 1.244 1571.7 2119.2)" d="m54.155 420.3v4.8872q0 0.59187 0.65951 0.59187h1.3359v0.6426h-5.8172v-0.6426h1.2345q0.7948 0 0.7948-0.59187v-9.9941q0-0.35512-0.18602-0.49041-0.1691-0.13528-0.60878-0.13528h-1.2345v-0.6426h6.4598q1.8602 0 2.9086 0.82862 1.0485 0.82861 1.0485 2.2491 0 1.1499-0.77788 1.9278-0.55805 0.55805-1.3867 0.8117-0.59187 0.18602-1.8602 0.3213 1.1668 0.3213 1.6741 0.67643 0.76097 0.52422 0.99772 1.4712 0.7948 3.213 1.3867 3.213 0.3213 0 0.52423-0.47349 0.21984-0.4735 0.21984-1.2852h0.57496q0 2.8917-2.1307 2.8917-0.91317 0-1.4712-0.65951-0.54114-0.65951-0.54114-1.8771 0-1.9447-0.54114-2.7733-0.62569-0.94699-2.2491-0.94699zm0-5.1239v4.4813h1.4881q1.6572 0 2.4013-0.59187 0.76097-0.60878 0.76097-1.9616 0-1.6403-0.87935-2.1646-0.62569-0.37203-2.3167-0.37203-0.76097 0-0.87935 0.0169-0.57496 0.0845-0.57496 0.59187zm18.248-0.60878v-0.6426h9.8927l0.25366 4.2107h-0.57496q-0.33821-1.8771-1.0315-2.7226-0.69333-0.84553-1.9447-0.84553h-2.452q-0.60878 0-0.60878 0.62569v4.4475h1.0823q0.93008 0 1.4543-0.62569 0.52423-0.62569 0.52423-1.8771h0.59187v5.8003h-0.59187q0-2.6719-2.0631-2.6719h-0.99772v4.9548q0 0.55805 0.7948 0.55805h1.9447q3.1623 0 3.6189-4.0078h0.60878l-0.20293 4.6504h-10.299v-0.6426h0.84553q0.91317 0 0.91317-0.67643v-9.9096q0-0.62569-0.74406-0.62569zm30.846 7.5252h0.60878q-0.25365 2.1815-1.505 3.399-1.2514 1.2006-3.213 1.2006-2.452 0-4.1093-1.7587-1.6403-1.7756-1.6403-4.4813 0-2.8748 1.6234-4.8364 1.6403-1.9785 4.0078-1.9785 0.84553 0 1.5896 0.30439 0.74406 0.30439 1.5896 0.94699l0.59187-1.2176h0.54114l0.20292 5.0393h-0.55804q-1.1499-4.4136-3.8894-4.4136-3.5681 0-3.5681 6.1385 0 2.7226 0.98081 4.1431 0.99772 1.4036 2.8241 1.4036 3.3314 0 3.9232-3.8894zm16.692-8.4553q2.5197 0 4.2107 1.8432t1.691 4.7011q0 2.841-1.691 4.6842-1.6911 1.8432-4.1262 1.8432t-4.1093-1.8602-1.6742-4.718q0-2.7902 1.6742-4.6335 1.691-1.8602 4.0247-1.8602zm0.13529 0.65951q-1.0146 0-1.8263 0.54114-0.7948 0.54114-1.2683 1.5558-0.30439 0.62569-0.45658 1.5896-0.1522 0.9639-0.1522 2.1307 0 5.9356 3.6527 5.9356 1.7756 0 2.7226-1.4712 0.9639-1.4712 0.9639-4.3291 0-5.9525-3.6358-5.9525zm19.939 6.0032v4.8872q0 0.59187 0.65951 0.59187h1.3359v0.6426h-5.8172v-0.6426h1.2345q0.79479 0 0.79479-0.59187v-9.9941q0-0.35512-0.18602-0.49041-0.1691-0.13528-0.60877-0.13528h-1.2345v-0.6426h6.4598q1.8602 0 2.9086 0.82862 1.0485 0.82861 1.0485 2.2491 0 1.1499-0.77789 1.9278-0.55805 0.55805-1.3867 0.8117-0.59187 0.18602-1.8602 0.3213 1.1668 0.3213 1.6741 0.67643 0.76098 0.52422 0.99772 1.4712 0.7948 3.213 1.3867 3.213 0.3213 0 0.52422-0.47349 0.21984-0.4735 0.21984-1.2852h0.57496q0 2.8917-2.1307 2.8917-0.91317 0-1.4712-0.65951-0.54114-0.65951-0.54114-1.8771 0-1.9447-0.54114-2.7733-0.62569-0.94699-2.2491-0.94699zm0-5.1239v4.4813h1.4881q1.6572 0 2.4013-0.59187 0.76097-0.60878 0.76097-1.9616 0-1.6403-0.87934-2.1646-0.62569-0.37203-2.3168-0.37203-0.76097 0-0.87934 0.0169-0.57496 0.0845-0.57496 0.59187zm18.197-0.60878v-0.6426h6.4598q1.1499 0 1.9447 0.27057 0.79479 0.25366 1.6065 1.0146 1.894 1.7925 1.894 4.9379 0 2.6719-1.2683 4.2953-1.2514 1.6234-3.5174 1.9109-0.25366 0.0338-0.67642 0.0507-0.40586 0.0169-0.65951 0.0169h-5.7834v-0.6426h1.1837q0.81171 0 0.81171-0.59187v-10.062q0-0.55805-0.71025-0.55805zm5.9694 0h-1.4205q-0.76098 0-0.76098 0.60878v9.9941q0 0.60878 0.93008 0.60878h1.0654q2.1476 0 3.1115-1.3021 0.9639-1.319 0.9639-4.1262 0-2.9762-0.94699-4.3798t-2.9424-1.4036zm16.388 7.1532h0.60878q0.33821 1.9616 1.5558 3.1454 1.2176 1.1837 2.8241 1.1837 1.2345 0 2.0293-0.72715 0.7948-0.74406 0.7948-1.7925 0-0.82861-0.57496-1.3867-0.57496-0.57496-1.6234-0.81171-2.1138-0.47349-2.9932-0.79479-1.3021-0.4735-1.8263-1.1161-0.60878-0.74406-0.60878-2.0462 0-1.6065 1.0485-2.6719 1.0484-1.0654 2.655-1.0654 0.87935 0 1.5727 0.30439 0.71024 0.30439 1.4205 0.91317l0.77788-1.0992h0.60878l0.0507 4.5828h-0.55805q-0.99772-4.0416-3.8894-4.0416-1.133 0-1.8602 0.67642-0.71024 0.65951-0.71024 1.6065 0 0.9639 0.65951 1.522 0.50732 0.43968 2.5873 0.91317 2.0969 0.4735 2.9763 1.0146 1.4881 0.91317 1.4881 2.7057 0 1.691-1.133 2.8072-1.133 1.1161-2.9594 1.1161-1.9109 0-3.3652-1.2514l-0.94699 1.1668h-0.60878z" fill="#b0b0b2" stroke-width="1.0001" style="white-space:pre" aria-label="RECORDS"/>
     <path id="contour" class="logo-element logo-contour" d="m1631.9 2652.7v-70.85h183.53v70.855z" fill-opacity="0" stroke="#b0b0b2" stroke-width=".99286"/>
    </g>
   </g>
  </g>
  <g id="inputs">
-  <text x="237" y="34.400002" fill="#d0d0d1" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="10px" font-weight="500" letter-spacing=".6" text-anchor="middle"><tspan font-family="'Helvetica Neue'" font-weight="normal">MIC / LINE IN</tspan></text>
+  <text x="237" y="34.400002" fill="#d0d0d1" font-family="'ASM Helvetica Neue', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="10px" font-weight="500" letter-spacing=".6" text-anchor="middle"><tspan font-family="'ASM Helvetica Neue', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-weight="normal">MIC / LINE IN</tspan></text>
   <g id="xlr" transform="matrix(.35 0 0 .35 195 48.5)">
    <use x="35" y="35" xlink:href="#xlFix"/>
    <use x="205" y="205" xlink:href="#xlFix"/>
@@ -395,8 +366,8 @@
  </g>
  <g id="outputs">
   <g id="monitor-out" transform="matrix(.35233 0 0 .35233 308 19.95)">
-   <g fill="#c6c6c5" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="500" text-anchor="middle">
-    <text x="193" y="42" font-size="28px"><tspan font-family="'Helvetica Neue'" font-weight="normal">MONITOR OUT</tspan></text>
+   <g fill="#c6c6c5" font-family="'ASM Helvetica Neue', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-weight="500" text-anchor="middle">
+    <text x="193" y="42" font-size="28px"><tspan font-family="'ASM Helvetica Neue', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-weight="normal">MONITOR OUT</tspan></text>
     <g font-size="25px">
      <text x="18" y="202">L</text>
      <text x="18" y="323">R</text>
@@ -421,7 +392,6 @@
  <g id="display">
   <rect x="110" y="162" width="516" height="306" rx="6" fill="#535456"/>
   <rect x="110" y="160" width="516" height="306" rx="6" fill="#050506"/>
-  <rect x="110" y="161" width="516" height="306" rx="6" fill="url(#well)"/>
   <rect x="117" y="168" width="502" height="292" rx="2" fill="#070709"/>
   <rect id="screen" x="118" y="169" width="500" height="290" rx="0" fill="url(#glass)"/>
  </g>
@@ -435,31 +405,33 @@
   </g>
   <rect x="59" y="188" width="12" height="270" rx="6" fill="#555558"/>
   <rect x="59" y="187" width="12" height="270" rx="6" fill="url(#slot)"/>
-  <path d="m36 217h20m18 0h20" stroke="#c6c6c5" stroke-linecap="round"/>
-  <g stroke="#909093" stroke-linecap="round">
-   <path d="m45 230.12h11m18 0h11"/>
-   <path d="m45 243.25h11m18 0h11"/>
-   <path d="m45 256.38h11m18 0h11"/>
+  <g stroke-linecap="round">
+   <path d="m36 217h20m18 0h20" stroke="#c6c6c5"/>
+   <g stroke="#909093">
+    <path d="m45 230.12h11m18 0h11"/>
+    <path d="m45 243.25h11m18 0h11"/>
+    <path d="m45 256.38h11m18 0h11"/>
+   </g>
+   <path d="m36 269.5h20m18 0h20" stroke="#c6c6c5" stroke-width="2.7"/>
+   <g stroke="#909093">
+    <path d="m45 282.62h11m18 0h11"/>
+    <path d="m45 295.75h11m18 0h11"/>
+    <path d="m45 308.88h11m18 0h11"/>
+   </g>
+   <path d="m36 322h20m18 0h20" stroke="#c6c6c5"/>
+   <g stroke="#909093">
+    <path d="m45 335.12h11m18 0h11"/>
+    <path d="m45 348.25h11m18 0h11"/>
+    <path d="m45 361.38h11m18 0h11"/>
+   </g>
+   <path d="m36 374.5h20m18 0h20" stroke="#c6c6c5"/>
+   <g stroke="#909093">
+    <path d="m45 387.62h11m18 0h11"/>
+    <path d="m45 400.75h11m18 0h11"/>
+    <path d="m45 413.88h11m18 0h11"/>
+   </g>
+   <path d="m36 427h20m18 0h20" stroke="#c6c6c5"/>
   </g>
-  <path d="m36 269.5h20m18 0h20" stroke="#c6c6c5" stroke-linecap="round" stroke-width="2.7"/>
-  <g stroke="#909093" stroke-linecap="round">
-   <path d="m45 282.62h11m18 0h11"/>
-   <path d="m45 295.75h11m18 0h11"/>
-   <path d="m45 308.88h11m18 0h11"/>
-  </g>
-  <path d="m36 322h20m18 0h20" stroke="#c6c6c5" stroke-linecap="round"/>
-  <g stroke="#909093" stroke-linecap="round">
-   <path d="m45 335.12h11m18 0h11"/>
-   <path d="m45 348.25h11m18 0h11"/>
-   <path d="m45 361.38h11m18 0h11"/>
-  </g>
-  <path d="m36 374.5h20m18 0h20" stroke="#c6c6c5" stroke-linecap="round"/>
-  <g stroke="#909093" stroke-linecap="round">
-   <path d="m45 387.62h11m18 0h11"/>
-   <path d="m45 400.75h11m18 0h11"/>
-   <path d="m45 413.88h11m18 0h11"/>
-  </g>
-  <path d="m36 427h20m18 0h20" stroke="#c6c6c5" stroke-linecap="round"/>
   <g id="fader-handle" transform="translate(48 239.5)">
    <rect x="1" y="4" width="34" height="60" rx="3" filter="url(#shadow3)" opacity=".72"/>
    <g transform="translate(0)">
@@ -494,7 +466,7 @@
   <rect x="26" y="479" width="341" height="111" rx="5" filter="url(#shadow2)" opacity=".72"/>
   <rect x="26.5" y="476.5" width="340" height="110" rx="5" fill="url(#controlsPlate)" stroke="#78797b"/>
   <rect x="27" y="477" width="339" height="109" rx="4" fill="#fff" filter="url(#grain)" opacity=".072"/>
-  <text x="196.5" y="496" fill="#d0d0cf" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="10px" font-weight="600" letter-spacing="1.75" text-anchor="middle"><tspan font-family="'Helvetica Neue'" font-weight="bold">QOBUZ · STREAMING</tspan></text>
+  <text x="196.5" y="496" fill="#d0d0cf" font-family="'ASM Helvetica Neue', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="10px" font-weight="600" letter-spacing="1.75" text-anchor="middle"><tspan font-family="'ASM Helvetica Neue', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-weight="bold">QOBUZ · STREAMING</tspan></text>
   <rect x="39" y="509" width="315" height="1" rx="0" fill="#777"/>
  </g>
  <g id="power">
@@ -507,7 +479,7 @@
     <path d="M-21.4 0A12 12 0 0 1-9.5-11.9H9.5A12 12 0 0 1 21.4 0" fill="none" opacity=".79" stroke="#ffb7a4" stroke-width=".9"/>
     <rect x="-22" y="-12.5" width="44" height="25" rx="12.5" fill="#fff" filter="url(#grain)" opacity=".052"/>
    </g>
-   <text y="32" fill="#d0d0cf" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="10px" font-weight="600" letter-spacing=".5" text-anchor="middle"><tspan font-family="'Helvetica Neue'" font-weight="bold">POWER</tspan></text>
+   <text y="32" fill="#d0d0cf" font-family="'ASM Helvetica Neue', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="10px" font-weight="600" letter-spacing=".5" text-anchor="middle"><tspan font-family="'ASM Helvetica Neue', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-weight="bold">POWER</tspan></text>
   </g>
  </g>
  <g id="reset">
@@ -520,7 +492,7 @@
     <path d="M-21.4 0A12 12 0 0 1-9.5-11.9H9.5A12 12 0 0 1 21.4 0" fill="none" opacity=".79" stroke="#747477" stroke-width=".9"/>
     <rect x="-22" y="-12.5" width="44" height="25" rx="12.5" fill="#fff" filter="url(#grain)" opacity=".052"/>
    </g>
-   <text y="32" fill="#d0d0cf" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="10px" font-weight="600" letter-spacing=".5" text-anchor="middle"><tspan font-family="'Helvetica Neue'" font-weight="bold">RESET</tspan></text>
+   <text y="32" fill="#d0d0cf" font-family="'ASM Helvetica Neue', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="10px" font-weight="600" letter-spacing=".5" text-anchor="middle"><tspan font-family="'ASM Helvetica Neue', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-weight="bold">RESET</tspan></text>
   </g>
  </g>
  <g id="open">
@@ -533,7 +505,7 @@
     <path d="M-21.4 0A12 12 0 0 1-9.5-11.9H9.5A12 12 0 0 1 21.4 0" fill="none" opacity=".79" stroke="#747477" stroke-width=".9"/>
     <rect x="-22" y="-12.5" width="44" height="25" rx="12.5" fill="#fff" filter="url(#grain)" opacity=".052"/>
    </g>
-   <text y="32" fill="#d0d0cf" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="10px" font-weight="600" letter-spacing=".5" text-anchor="middle"><tspan font-family="'Helvetica Neue'" font-weight="bold">OPEN</tspan></text>
+   <text y="32" fill="#d0d0cf" font-family="'ASM Helvetica Neue', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="10px" font-weight="600" letter-spacing=".5" text-anchor="middle"><tspan font-family="'ASM Helvetica Neue', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-weight="bold">OPEN</tspan></text>
   </g>
  </g>
  <g id="knob-panel">
@@ -598,7 +570,7 @@
     <use transform="rotate(-12,34,34)" xlink:href="#colorridge"/>
     <path d="m34 17v16" stroke="#101011" stroke-linecap="round" stroke-width="3"/>
    </g>
-   <text x="34" y="84" display="none" fill="#151517" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="10px" font-weight="600" letter-spacing=".5" text-anchor="middle"><tspan font-family="'Helvetica Neue'" font-weight="bold">COLOR</tspan></text>
+   <text x="34" y="84" display="none" fill="#151517" font-family="'ASM Helvetica Neue', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="10px" font-weight="600" letter-spacing=".5" text-anchor="middle"><tspan font-family="'ASM Helvetica Neue', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-weight="bold">COLOR</tspan></text>
   </g>
  </g>
  <g id="contrast">
@@ -658,7 +630,7 @@
     <use transform="rotate(-12,34,34)" xlink:href="#contrastridge"/>
     <path d="m34 17v16" stroke="#101011" stroke-linecap="round" stroke-width="3"/>
    </g>
-   <text x="34" y="84" display="none" fill="#151517" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="10px" font-weight="600" letter-spacing=".5" text-anchor="middle"><tspan font-family="'Helvetica Neue'" font-weight="bold">CONTRAST</tspan></text>
+   <text x="34" y="84" display="none" fill="#151517" font-family="'ASM Helvetica Neue', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="10px" font-weight="600" letter-spacing=".5" text-anchor="middle"><tspan font-family="'ASM Helvetica Neue', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-weight="bold">CONTRAST</tspan></text>
   </g>
  </g>
 </svg>

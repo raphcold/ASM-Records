@@ -5,16 +5,34 @@
 }
 
 @font-face {
-    font-family: "Helvetica Neue Light";
-    src: url("../fonts/HelveticaNeueLight.ttf") format("truetype");
-    font-weight: 300;
+    font-family: "ASM Helvetica Neue";
+    src: url("../fonts/HelveticaNeue-Roman.otf") format("opentype");
+    font-style: normal;
+    font-weight: 400;
     font-display: swap;
 }
 
 @font-face {
-    font-family: "Helvetica Neue Italic";
+    font-family: "ASM Helvetica Neue";
     src: url("../fonts/HelveticaNeueItalic.ttf") format("truetype");
     font-style: italic;
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "ASM Helvetica Neue";
+    src: url("../fonts/HelveticaNeueBold.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "ASM Helvetica Neue";
+    src: url("../fonts/HelveticaNeueBoldItalic.ttf") format("truetype");
+    font-style: italic;
+    font-weight: 700;
     font-display: swap;
 }
 
@@ -249,7 +267,7 @@ body {
 .support-button__label {
     position: relative;
     color: #e4e3df;
-    font-family: "Helvetica Neue Italic", sans-serif;
+    font-family: "ASM Helvetica Neue", "Helvetica Neue", Arial, sans-serif;
     font-size: 12px;
     font-weight: 400;
     font-style: italic;
